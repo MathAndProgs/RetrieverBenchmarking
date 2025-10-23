@@ -1,0 +1,112 @@
+[
+  {
+    "query": "What is the capital of France?",
+    "golden_spans": [
+      "Paris is the capital",
+      "founded in the 3rd century BC"
+    ],
+    "retrieve_results": [
+      "Paris is the capital and most populous city of France. It was founded in the 3rd century BC by a Celtic people called the Parisii.",
+      "France is a country in Western Europe."
+    ],
+    "expected_strict": true,
+    "expected_flex": true,
+    "comment": "Both spans fully contained - should pass both metrics"
+  },
+  {
+    "query": "How does photosynthesis work?",
+    "golden_spans": [
+      "plants convert sunlight into energy",
+      "chlorophyll absorbs light"
+    ],
+    "retrieve_results": [
+      "During photosynthesis, plants convert sunlight into energy through a complex process.",
+      "The green pigment called chlorophyll plays a key role."
+    ],
+    "expected_strict": false,
+    "expected_flex": true,
+    "comment": "First span fully contained, second span partial match - should pass only flex"
+  },
+  {
+    "query": "What is quantum computing?",
+    "golden_spans": [
+      "quantum bits or qubits",
+      "superposition principle"
+    ],
+    "retrieve_results": [
+      "Quantum computers use quantum bits or qubits which can exist in multiple states simultaneously.",
+      "This is based on the superposition principle of quantum mechanics."
+    ],
+    "expected_strict": true,
+    "expected_flex": true,
+    "comment": "Both spans fully contained - should pass both metrics"
+  },
+  {
+    "query": "Explain machine learning",
+    "golden_spans": [
+      "algorithms learn from data",
+      "pattern recognition"
+    ],
+    "retrieve_results": [
+      "Machine learning involves algorithms that can improve automatically.",
+      "It is widely used in various applications including image processing."
+    ],
+    "expected_strict": false,
+    "expected_flex": false,
+    "comment": "No spans found - should fail both metrics"
+  },
+  {
+    "query": "What is DNA?",
+    "golden_spans": [
+      "deoxyribonucleic acid",
+      "double helix structure",
+      "genetic information"
+    ],
+    "retrieve_results": [
+      "DNA, or deoxyribonucleic acid, is the molecule that carries genetic information in living organisms.",
+      "It has a distinctive double helix structure discovered by Watson and Crick."
+    ],
+    "expected_strict": true,
+    "expected_flex": true,
+    "comment": "Multiple spans, all fully contained - should pass both metrics"
+  },
+  {
+    "query": "History of the Internet",
+    "golden_spans": [
+      "ARPANET was the precursor",
+      "Tim Berners-Lee invented the World Wide Web"
+    ],
+    "retrieve_results": [
+      "The Internet evolved from ARPANET, a research project.",
+      "Tim Berners-Lee invented the"
+    ],
+    "expected_strict": false,
+    "expected_flex": true,
+    "comment": "First span partial, second span partial - should pass only flex"
+  },
+  {
+    "query": "What causes earthquakes?",
+    "golden_spans": [
+      "tectonic plates",
+      "seismic waves"
+    ],
+    "retrieve_results": [
+      "Earthquakes are caused by the movement of tectonic plates in the Earth's crust.",
+      "They generate seismic waves that propagate through the ground."
+    ],
+    "expected_strict": true,
+    "expected_flex": true,
+    "comment": "Both spans fully contained - should pass both metrics"
+  },
+  {
+    "query": "Empty test case",
+    "golden_spans": [],
+    "retrieve_results": [
+      "Some random text here."
+    ],
+    "expected_strict": true,
+    "expected_flex": true,
+    "comment": "Edge case: no golden spans - vacuously true, should pass both"
+  }
+]
+

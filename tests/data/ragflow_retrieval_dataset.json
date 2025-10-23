@@ -1,0 +1,652 @@
+[
+  {
+    "query": "What is RAPTOR and how does it work?",
+    "golden_spans": [
+      "RAPTOR (Recursive Abstractive Processing for Tree Organized Retrieval) is an enhanced document preprocessing technique introduced in a 2024 paper. Designed to tackle multi-hop question-answering issues, RAPTOR performs recursive clustering and summarization of document chunks to build a hierarchical tree structure.",
+      "After the original documents are divided into chunks, the chunks are clustered by semantic similarity rather than by their original order in the text. Clusters are then summarized into higher-level chunks by your system's default chat model. This process is applied recursively, forming a tree structure with various levels of summarization from the bottom up."
+    ],
+    "language": "en",
+    "question_id": "q001",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "Что такое RAPTOR и как он работает?",
+    "golden_spans": [
+      "RAPTOR (Recursive Abstractive Processing for Tree Organized Retrieval) is an enhanced document preprocessing technique introduced in a 2024 paper. Designed to tackle multi-hop question-answering issues, RAPTOR performs recursive clustering and summarization of document chunks to build a hierarchical tree structure.",
+      "After the original documents are divided into chunks, the chunks are clustered by semantic similarity rather than by their original order in the text. Clusters are then summarized into higher-level chunks by your system's default chat model. This process is applied recursively, forming a tree structure with various levels of summarization from the bottom up."
+    ],
+    "language": "ru",
+    "question_id": "q001",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "How do I configure a dataset in RAGFlow?",
+    "golden_spans": [
+      "The following screenshot shows the configuration page of a dataset. A proper configuration of your dataset is crucial for future AI chats. For example, choosing the wrong embedding model or chunking method would cause unexpected semantic loss or mismatched answers in chats.",
+      "This section covers the following topics: Select chunking method, Select embedding model, Upload file, Parse file, Intervene with file parsing results, Run retrieval testing"
+    ],
+    "language": "en",
+    "question_id": "q002",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "Как настроить датасет в RAGFlow?",
+    "golden_spans": [
+      "The following screenshot shows the configuration page of a dataset. A proper configuration of your dataset is crucial for future AI chats. For example, choosing the wrong embedding model or chunking method would cause unexpected semantic loss or mismatched answers in chats.",
+      "This section covers the following topics: Select chunking method, Select embedding model, Upload file, Parse file, Intervene with file parsing results, Run retrieval testing"
+    ],
+    "language": "ru",
+    "question_id": "q002",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "What are the differences between RAGFlow full edition and slim edition?",
+    "golden_spans": [
+      "Each RAGFlow release is available in two editions: Slim edition: excludes built-in embedding models and is identified by a -slim suffix added to the version name. Example: infiniflow/ragflow:v0.21.0-slim. Full edition: includes built-in embedding models and has no suffix added to the version name. Example: infiniflow/ragflow:v0.21.0",
+      "infiniflow/ragflow:v0.21.0-slim (default): The RAGFlow Docker image without embedding models. infiniflow/ragflow:v0.21.0: The RAGFlow Docker image with the following built-in embedding models: BAAI/bge-large-zh-v1.5, maidalun1020/bce-embedding-base_v1"
+    ],
+    "language": "en",
+    "question_id": "q003",
+    "topic": "deployment"
+  },
+  {
+    "query": "В чем разница между полной и облегченной версией RAGFlow?",
+    "golden_spans": [
+      "Each RAGFlow release is available in two editions: Slim edition: excludes built-in embedding models and is identified by a -slim suffix added to the version name. Example: infiniflow/ragflow:v0.21.0-slim. Full edition: includes built-in embedding models and has no suffix added to the version name. Example: infiniflow/ragflow:v0.21.0",
+      "infiniflow/ragflow:v0.21.0-slim (default): The RAGFlow Docker image without embedding models. infiniflow/ragflow:v0.21.0: The RAGFlow Docker image with the following built-in embedding models: BAAI/bge-large-zh-v1.5, maidalun1020/bce-embedding-base_v1"
+    ],
+    "language": "ru",
+    "question_id": "q003",
+    "topic": "deployment"
+  },
+  {
+    "query": "How do I create and configure an agent in RAGFlow?",
+    "golden_spans": [
+      "Agents and RAG are complementary techniques, each enhancing the other's capabilities in business applications. RAGFlow v0.8.0 introduces an agent mechanism, featuring a no-code workflow editor on the front end and a comprehensive graph-based task orchestration framework on the back end.",
+      "Click the Agent tab in the middle top of the page to show the Agent page. As shown in the screenshot below, the cards on this page represent the created agents, which you can continue to edit.",
+      "Click + Create agent to show the agent template page. To create an agent from scratch, click Create Agent. Alternatively, to create an agent from one of our templates, click the desired card, such as Deep Research, name your agent in the pop-up dialogue, and click OK to confirm."
+    ],
+    "language": "en",
+    "question_id": "q004",
+    "topic": "agents"
+  },
+  {
+    "query": "Как создать и настроить агента в RAGFlow?",
+    "golden_spans": [
+      "Agents and RAG are complementary techniques, each enhancing the other's capabilities in business applications. RAGFlow v0.8.0 introduces an agent mechanism, featuring a no-code workflow editor on the front end and a comprehensive graph-based task orchestration framework on the back end.",
+      "Click the Agent tab in the middle top of the page to show the Agent page. As shown in the screenshot below, the cards on this page represent the created agents, which you can continue to edit.",
+      "Click + Create agent to show the agent template page. To create an agent from scratch, click Create Agent. Alternatively, to create an agent from one of our templates, click the desired card, such as Deep Research, name your agent in the pop-up dialogue, and click OK to confirm."
+    ],
+    "language": "ru",
+    "question_id": "q004",
+    "topic": "agents"
+  },
+  {
+    "query": "What chunking methods are available in RAGFlow?",
+    "golden_spans": [
+      "RAGFlow offers multiple built-in chunking template to facilitate chunking files of different layouts and ensure semantic integrity. From the Built-in chunking method dropdown under Parse type, you can choose the default template that suits the layouts and formats of your files.",
+      "General: Files are consecutively chunked based on a preset chunk token number. Q&A: XLSX, XLS (Excel 97-2003), CSV/TXT. Resume: Enterprise edition only. Manual: PDF. Table: XLSX, XLS (Excel 97-2003), CSV/TXT. Paper: PDF. Book: DOCX, PDF, TXT. Laws: DOCX, PDF, TXT. Presentation: PDF, PPTX. Picture: JPEG, JPG, PNG, TIF, GIF. One: Each document is chunked in its entirety (as one). Tag: The dataset functions as a tag set for the others."
+    ],
+    "language": "en",
+    "question_id": "q005",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "Какие методы чанкинга доступны в RAGFlow?",
+    "golden_spans": [
+      "RAGFlow offers multiple built-in chunking template to facilitate chunking files of different layouts and ensure semantic integrity. From the Built-in chunking method dropdown under Parse type, you can choose the default template that suits the layouts and formats of your files.",
+      "General: Files are consecutively chunked based on a preset chunk token number. Q&A: XLSX, XLS (Excel 97-2003), CSV/TXT. Resume: Enterprise edition only. Manual: PDF. Table: XLSX, XLS (Excel 97-2003), CSV/TXT. Paper: PDF. Book: DOCX, PDF, TXT. Laws: DOCX, PDF, TXT. Presentation: PDF, PPTX. Picture: JPEG, JPG, PNG, TIF, GIF. One: Each document is chunked in its entirety (as one). Tag: The dataset functions as a tag set for the others."
+    ],
+    "language": "ru",
+    "question_id": "q005",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "How do I deploy RAGFlow from source code?",
+    "golden_spans": [
+      "A guide explaining how to set up a RAGFlow service from its source code. By following this guide, you'll be able to debug using the source code.",
+      "Prerequisites: CPU ≥ 4 cores, RAM ≥ 16 GB, Disk ≥ 50 GB, Docker ≥ 24.0.0 & Docker Compose ≥ v2.26.1",
+      "Clone the RAGFlow repository: git clone https://github.com/infiniflow/ragflow.git, cd ragflow/",
+      "Install Python dependencies: Install uv: pipx install uv. Install Python dependencies: uv sync --python 3.10 # install RAGFlow dependent python modules"
+    ],
+    "language": "en",
+    "question_id": "q006",
+    "topic": "deployment"
+  },
+  {
+    "query": "Как развернуть RAGFlow из исходного кода?",
+    "golden_spans": [
+      "A guide explaining how to set up a RAGFlow service from its source code. By following this guide, you'll be able to debug using the source code.",
+      "Prerequisites: CPU ≥ 4 cores, RAM ≥ 16 GB, Disk ≥ 50 GB, Docker ≥ 24.0.0 & Docker Compose ≥ v2.26.1",
+      "Clone the RAGFlow repository: git clone https://github.com/infiniflow/ragflow.git, cd ragflow/",
+      "Install Python dependencies: Install uv: pipx install uv. Install Python dependencies: uv sync --python 3.10 # install RAGFlow dependent python modules"
+    ],
+    "language": "ru",
+    "question_id": "q006",
+    "topic": "deployment"
+  },
+  {
+    "query": "What is the Retrieval component and how do I use it?",
+    "golden_spans": [
+      "A Retrieval component is essential in most RAG scenarios, where information is extracted from designated datasets before being sent to the LLM for content generation. A Retrieval component can operate either as a standalone workflow module or as a tool for an Agent component.",
+      "The Retrieval component depends on query variables to specify its queries. By default, you can use sys.query, which is the user query and the default output of the Begin component. All global variables defined before the Retrieval component can also be used as query statements.",
+      "You can specify one or multiple datasets to retrieve data from. If selecting mutiple, ensure they use the same embedding model."
+    ],
+    "language": "en",
+    "question_id": "q007",
+    "topic": "agents"
+  },
+  {
+    "query": "Что такое компонент Retrieval и как его использовать?",
+    "golden_spans": [
+      "A Retrieval component is essential in most RAG scenarios, where information is extracted from designated datasets before being sent to the LLM for content generation. A Retrieval component can operate either as a standalone workflow module or as a tool for an Agent component.",
+      "The Retrieval component depends on query variables to specify its queries. By default, you can use sys.query, which is the user query and the default output of the Begin component. All global variables defined before the Retrieval component can also be used as query statements.",
+      "You can specify one or multiple datasets to retrieve data from. If selecting mutiple, ensure they use the same embedding model."
+    ],
+    "language": "ru",
+    "question_id": "q007",
+    "topic": "agents"
+  },
+  {
+    "query": "How do I run a retrieval test on my dataset?",
+    "golden_spans": [
+      "Conduct a retrieval test on your dataset to check whether the intended chunks can be retrieved.",
+      "After your files are uploaded and parsed, it is recommended that you run a retrieval test before proceeding with the chat assistant configuration. Running a retrieval test is not an unnecessary or superfluous step at all!",
+      "During a retrieval test, chunks created from your specified chunking method are retrieved using a hybrid search. This search combines weighted keyword similarity with either weighted vector cosine similarity or a weighted reranking score, depending on your settings."
+    ],
+    "language": "en",
+    "question_id": "q008",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "Как запустить тест поиска на моем датасете?",
+    "golden_spans": [
+      "Conduct a retrieval test on your dataset to check whether the intended chunks can be retrieved.",
+      "After your files are uploaded and parsed, it is recommended that you run a retrieval test before proceeding with the chat assistant configuration. Running a retrieval test is not an unnecessary or superfluous step at all!",
+      "During a retrieval test, chunks created from your specified chunking method are retrieved using a hybrid search. This search combines weighted keyword similarity with either weighted vector cosine similarity or a weighted reranking score, depending on your settings."
+    ],
+    "language": "ru",
+    "question_id": "q008",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "What is the difference between AI search and AI chat?",
+    "golden_spans": [
+      "AI search: This is a single-turn AI conversation using a predefined retrieval strategy (a hybrid search of weighted keyword similarity and weighted vector similarity) and the system's default chat model. It does not involve advanced RAG strategies like knowledge graph, auto-keyword, or auto-question. Retrieved chunks will be listed below the chat model's response.",
+      "AI chat: This is a multi-turn AI conversation where you can define your retrieval strategy (a weighted reranking score can be used to replace the weighted vector similarity in a hybrid search) and choose your chat model. In an AI chat, you can configure advanced RAG strategies, such as knowledge graphs, auto-keyword, and auto-question, for your specific case. Retrieved chunks are not displayed along with the answer."
+    ],
+    "language": "en",
+    "question_id": "q009",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "В чем разница между AI поиском и AI чатом?",
+    "golden_spans": [
+      "AI search: This is a single-turn AI conversation using a predefined retrieval strategy (a hybrid search of weighted keyword similarity and weighted vector similarity) and the system's default chat model. It does not involve advanced RAG strategies like knowledge graph, auto-keyword, or auto-question. Retrieved chunks will be listed below the chat model's response.",
+      "AI chat: This is a multi-turn AI conversation where you can define your retrieval strategy (a weighted reranking score can be used to replace the weighted vector similarity in a hybrid search) and choose your chat model. In an AI chat, you can configure advanced RAG strategies, such as knowledge graphs, auto-keyword, and auto-question, for your specific case. Retrieved chunks are not displayed along with the answer."
+    ],
+    "language": "ru",
+    "question_id": "q009",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "How do I deploy local models using Ollama?",
+    "golden_spans": [
+      "RAGFlow supports deploying models locally using Ollama, Xinference, IPEX-LLM, or jina. If you have locally deployed models to leverage or wish to enable GPU or CUDA for inference acceleration, you can bind Ollama or Xinference into RAGFlow and use either of them as a local server for interacting with your local models.",
+      "Ollama enables you to run open-source large language models that you deployed locally. It bundles model weights, configurations, and data into a single package, defined by a Modelfile, and optimizes setup and configurations, including GPU usage.",
+      "Deploy Ollama using Docker: $ sudo docker run --name ollama -p 11434:11434 ollama/ollama"
+    ],
+    "language": "en",
+    "question_id": "q010",
+    "topic": "deployment"
+  },
+  {
+    "query": "Как развернуть локальные модели с помощью Ollama?",
+    "golden_spans": [
+      "RAGFlow supports deploying models locally using Ollama, Xinference, IPEX-LLM, or jina. If you have locally deployed models to leverage or wish to enable GPU or CUDA for inference acceleration, you can bind Ollama or Xinference into RAGFlow and use either of them as a local server for interacting with your local models.",
+      "Ollama enables you to run open-source large language models that you deployed locally. It bundles model weights, configurations, and data into a single package, defined by a Modelfile, and optimizes setup and configurations, including GPU usage.",
+      "Deploy Ollama using Docker: $ sudo docker run --name ollama -p 11434:11434 ollama/ollama"
+    ],
+    "language": "ru",
+    "question_id": "q010",
+    "topic": "deployment"
+  },
+  {
+    "query": "What is a knowledge graph and how do I construct one?",
+    "golden_spans": [
+      "To enhance multi-hop question-answering, RAGFlow adds a knowledge graph construction step between data extraction and indexing. This step creates additional chunks from existing ones generated by your specified chunking method.",
+      "Knowledge graphs are especially useful for multi-hop question-answering involving nested logic. They outperform traditional extraction approaches when you are performing question answering on books or works with complex entities and relationships.",
+      "The types of the entities to extract from your dataset. The default types are: organization, person, event, and category. Add or remove types to suit your specific dataset."
+    ],
+    "language": "en",
+    "question_id": "q011",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "Что такое граф знаний и как его построить?",
+    "golden_spans": [
+      "To enhance multi-hop question-answering, RAGFlow adds a knowledge graph construction step between data extraction and indexing. This step creates additional chunks from existing ones generated by your specified chunking method.",
+      "Knowledge graphs are especially useful for multi-hop question-answering involving nested logic. They outperform traditional extraction approaches when you are performing question answering on books or works with complex entities and relationships.",
+      "The types of the entities to extract from your dataset. The default types are: organization, person, event, and category. Add or remove types to suit your specific dataset."
+    ],
+    "language": "ru",
+    "question_id": "q011",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "How do I manage files in RAGFlow?",
+    "golden_spans": [
+      "RAGFlow's file management allows you to upload files individually or in bulk. You can then link an uploaded file to multiple target datasets. This guide showcases some basic usages of the file management feature.",
+      "Compared to uploading files directly to various datasets, uploading them to RAGFlow's file management and then linking them to different datasets is not an unnecessary step, particularly when you want to delete some parsed files or an entire dataset but retain the original files.",
+      "RAGFlow's file management allows you to link an uploaded file to multiple datasets, creating a file reference in each target dataset. Therefore, deleting a file in your file management will AUTOMATICALLY REMOVE all related file references across the datasets."
+    ],
+    "language": "en",
+    "question_id": "q012",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "Как управлять файлами в RAGFlow?",
+    "golden_spans": [
+      "RAGFlow's file management allows you to upload files individually or in bulk. You can then link an uploaded file to multiple target datasets. This guide showcases some basic usages of the file management feature.",
+      "Compared to uploading files directly to various datasets, uploading them to RAGFlow's file management and then linking them to different datasets is not an unnecessary step, particularly when you want to delete some parsed files or an entire dataset but retain the original files.",
+      "RAGFlow's file management allows you to link an uploaded file to multiple datasets, creating a file reference in each target dataset. Therefore, deleting a file in your file management will AUTOMATICALLY REMOVE all related file references across the datasets."
+    ],
+    "language": "ru",
+    "question_id": "q012",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "What is the Switch component and when should I use it?",
+    "golden_spans": [
+      "A Switch component evaluates conditions based on the output of specific components, directing the flow of execution accordingly to enable complex branching logic.",
+      "A Switch component is essential for condition-based direction of execution flow. While it shares similarities with the Categorize component, which is also used in multi-pronged strategies, the key distinction lies in their approach: the evaluation of the Switch component is rule-based, whereas the Categorize component involves AI and uses an LLM for decision-making.",
+      "A Switch component must have at least one case, each with multiple specified conditions. When multiple conditions are specified for a case, you must set the logical relationship between them to either AND or OR."
+    ],
+    "language": "en",
+    "question_id": "q013",
+    "topic": "agents"
+  },
+  {
+    "query": "Что такое компонент Switch и когда его использовать?",
+    "golden_spans": [
+      "A Switch component evaluates conditions based on the output of specific components, directing the flow of execution accordingly to enable complex branching logic.",
+      "A Switch component is essential for condition-based direction of execution flow. While it shares similarities with the Categorize component, which is also used in multi-pronged strategies, the key distinction lies in their approach: the evaluation of the Switch component is rule-based, whereas the Categorize component involves AI and uses an LLM for decision-making.",
+      "A Switch component must have at least one case, each with multiple specified conditions. When multiple conditions are specified for a case, you must set the logical relationship between them to either AND or OR."
+    ],
+    "language": "ru",
+    "question_id": "q013",
+    "topic": "agents"
+  },
+  {
+    "query": "How do I configure similarity threshold and vector similarity weight?",
+    "golden_spans": [
+      "Similarity threshold: Chunks with similarities below the threshold will be filtered. By default, it is set to 0.2.",
+      "Vector similarity weight: The percentage by which vector similarity contributes to the overall score. By default, it is set to 0.3.",
+      "This parameter sets the weight of vector similarity in the composite similarity score. The total of the two weights must equal 1.0. Its default value is 0.3, which means the weight of keyword similarity in a combined search is 1 - 0.3 = 0.7."
+    ],
+    "language": "en",
+    "question_id": "q014",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "Как настроить порог схожести и вес векторной схожести?",
+    "golden_spans": [
+      "Similarity threshold: Chunks with similarities below the threshold will be filtered. By default, it is set to 0.2.",
+      "Vector similarity weight: The percentage by which vector similarity contributes to the overall score. By default, it is set to 0.3.",
+      "This parameter sets the weight of vector similarity in the composite similarity score. The total of the two weights must equal 1.0. Its default value is 0.3, which means the weight of keyword similarity in a combined search is 1 - 0.3 = 0.7."
+    ],
+    "language": "ru",
+    "question_id": "q014",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "What models are supported by RAGFlow?",
+    "golden_spans": [
+      "A complete list of models supported by RAGFlow, which will continue to expand.",
+      "Provider| Chat| Embedding| Rerank| Img2txt| Speech2txt| TTS. Anthropic| ✔️| | | | |. Azure-OpenAI| ✔️| ✔️| | ✔️| ✔️|. BAAI| | ✔️| ✔️| | |. BaiChuan| ✔️| ✔️| | | |. BaiduYiyan| ✔️| ✔️| ✔️| ✔️| |. Bedrock| ✔️| ✔️| | | |. Cohere| ✔️| ✔️| ✔️| ✔️| |",
+      "If your model is not listed here but has APIs compatible with those of OpenAI, click OpenAI-API-Compatible on the Model providers page to configure your model."
+    ],
+    "language": "en",
+    "question_id": "q015",
+    "topic": "deployment"
+  },
+  {
+    "query": "Какие модели поддерживает RAGFlow?",
+    "golden_spans": [
+      "A complete list of models supported by RAGFlow, which will continue to expand.",
+      "Provider| Chat| Embedding| Rerank| Img2txt| Speech2txt| TTS. Anthropic| ✔️| | | | |. Azure-OpenAI| ✔️| ✔️| | ✔️| ✔️|. BAAI| | ✔️| ✔️| | |. BaiChuan| ✔️| ✔️| | | |. BaiduYiyan| ✔️| ✔️| ✔️| ✔️| |. Bedrock| ✔️| ✔️| | | |. Cohere| ✔️| ✔️| ✔️| ✔️| |",
+      "If your model is not listed here but has APIs compatible with those of OpenAI, click OpenAI-API-Compatible on the Model providers page to configure your model."
+    ],
+    "language": "ru",
+    "question_id": "q015",
+    "topic": "deployment"
+  },
+  {
+    "query": "How do I use the Python API to create a dataset?",
+    "golden_spans": [
+      "RAGFlow.create_dataset(name: str, avatar: Optional[str] = None, description: Optional[str] = None, embedding_model: Optional[str] = BAAI/bge-large-zh-v1.5@BAAI, permission: str = me, chunk_method: str = naive, parser_config: DataSet.ParserConfig = None) -> DataSet",
+      "Creates a dataset. Parameters: name: str, Required. The unique name of the dataset to create. It must adhere to the following requirements: Maximum 128 characters. Case-insensitive.",
+      "from ragflow_sdk import RAGFlow. rag_object = RAGFlow(api_key=<YOUR_API_KEY>, base_url=http://<YOUR_BASE_URL>:9380). dataset = rag_object.create_dataset(name=kb_1)"
+    ],
+    "language": "en",
+    "question_id": "q016",
+    "topic": "api"
+  },
+  {
+    "query": "Как использовать Python API для создания датасета?",
+    "golden_spans": [
+      "RAGFlow.create_dataset(name: str, avatar: Optional[str] = None, description: Optional[str] = None, embedding_model: Optional[str] = BAAI/bge-large-zh-v1.5@BAAI, permission: str = me, chunk_method: str = naive, parser_config: DataSet.ParserConfig = None) -> DataSet",
+      "Creates a dataset. Parameters: name: str, Required. The unique name of the dataset to create. It must adhere to the following requirements: Maximum 128 characters. Case-insensitive.",
+      "from ragflow_sdk import RAGFlow. rag_object = RAGFlow(api_key=<YOUR_API_KEY>, base_url=http://<YOUR_BASE_URL>:9380). dataset = rag_object.create_dataset(name=kb_1)"
+    ],
+    "language": "ru",
+    "question_id": "q016",
+    "topic": "api"
+  },
+  {
+    "query": "What are the key differences between RAGFlow and other RAG products?",
+    "golden_spans": [
+      "The garbage in garbage out status quo remains unchanged despite the fact that LLMs have advanced Natural Language Processing (NLP) significantly. In its response, RAGFlow introduces two unique features compared to other Retrieval-Augmented Generation (RAG) products.",
+      "Fine-grained document parsing: Document parsing involves images and tables, with the flexibility for you to intervene as needed. Traceable answers with reduced hallucinations: You can trust RAGFlow's responses as you can view the citations and references supporting them."
+    ],
+    "language": "en",
+    "question_id": "q017",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "Какие ключевые отличия RAGFlow от других RAG продуктов?",
+    "golden_spans": [
+      "The garbage in garbage out status quo remains unchanged despite the fact that LLMs have advanced Natural Language Processing (NLP) significantly. In its response, RAGFlow introduces two unique features compared to other Retrieval-Augmented Generation (RAG) products.",
+      "Fine-grained document parsing: Document parsing involves images and tables, with the flexibility for you to intervene as needed. Traceable answers with reduced hallucinations: You can trust RAGFlow's responses as you can view the citations and references supporting them."
+    ],
+    "language": "ru",
+    "question_id": "q017",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "How do I upload and parse documents using the Python API?",
+    "golden_spans": [
+      "DataSet.upload_documents(document_list: list[dict]). Uploads documents to the current dataset.",
+      "Parameters: document_list: list[dict], Required. A list of dictionaries representing the documents to upload, each containing the following keys: display_name: (Optional) The file name to display in the dataset. blob: (Optional) The binary content of the file to upload.",
+      "DataSet.async_parse_documents(document_ids:list[str]) -> None. Parses documents in the current dataset."
+    ],
+    "language": "en",
+    "question_id": "q018",
+    "topic": "api"
+  },
+  {
+    "query": "Как загрузить и парсить документы с помощью Python API?",
+    "golden_spans": [
+      "DataSet.upload_documents(document_list: list[dict]). Uploads documents to the current dataset.",
+      "Parameters: document_list: list[dict], Required. A list of dictionaries representing the documents to upload, each containing the following keys: display_name: (Optional) The file name to display in the dataset. blob: (Optional) The binary content of the file to upload.",
+      "DataSet.async_parse_documents(document_ids:list[str]) -> None. Parses documents in the current dataset."
+    ],
+    "language": "ru",
+    "question_id": "q018",
+    "topic": "api"
+  },
+  {
+    "query": "What is cross-language search and how do I enable it?",
+    "golden_spans": [
+      "To perform a cross-language search, select one or more target languages from the dropdown menu. The system's default chat model will then translate your query entered in the Test text field into the selected target language(s). This translation ensures accurate semantic matching across languages, allowing you to retrieve relevant results regardless of language differences.",
+      "When selecting target languages, please ensure that these languages are present in the dataset to guarantee an effective search. If no target language is selected, the system will search only in the language of your query, which may cause relevant information in other languages to be missed."
+    ],
+    "language": "en",
+    "question_id": "q019",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "Что такое межъязыковой поиск и как его включить?",
+    "golden_spans": [
+      "To perform a cross-language search, select one or more target languages from the dropdown menu. The system's default chat model will then translate your query entered in the Test text field into the selected target language(s). This translation ensures accurate semantic matching across languages, allowing you to retrieve relevant results regardless of language differences.",
+      "When selecting target languages, please ensure that these languages are present in the dataset to guarantee an effective search. If no target language is selected, the system will search only in the language of your query, which may cause relevant information in other languages to be missed."
+    ],
+    "language": "ru",
+    "question_id": "q019",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "How do I create a chat assistant using the Python API?",
+    "golden_spans": [
+      "RAGFlow.create_chat(name: str, avatar: str = , dataset_ids: list[str] = [], llm: Chat.LLM = None, prompt: Chat.Prompt = None) -> Chat",
+      "Creates a chat assistant. Parameters: name: str, Required. The name of the chat assistant. dataset_ids: list[str]. The IDs of the associated datasets. Defaults to []. llm: Chat.LLM. The LLM settings for the chat assistant to create. Defaults to None.",
+      "from ragflow_sdk import RAGFlow. rag_object = RAGFlow(api_key=<YOUR_API_KEY>, base_url=http://<YOUR_BASE_URL>:9380). datasets = rag_object.list_datasets(name=kb_1). dataset_ids = []. for dataset in datasets: dataset_ids.append(dataset.id). assistant = rag_object.create_chat(Miss R, dataset_ids=dataset_ids)"
+    ],
+    "language": "en",
+    "question_id": "q020",
+    "topic": "api"
+  },
+  {
+    "query": "Как создать чат-ассистента с помощью Python API?",
+    "golden_spans": [
+      "RAGFlow.create_chat(name: str, avatar: str = , dataset_ids: list[str] = [], llm: Chat.LLM = None, prompt: Chat.Prompt = None) -> Chat",
+      "Creates a chat assistant. Parameters: name: str, Required. The name of the chat assistant. dataset_ids: list[str]. The IDs of the associated datasets. Defaults to []. llm: Chat.LLM. The LLM settings for the chat assistant to create. Defaults to None.",
+      "from ragflow_sdk import RAGFlow. rag_object = RAGFlow(api_key=<YOUR_API_KEY>, base_url=http://<YOUR_BASE_URL>:9380). datasets = rag_object.list_datasets(name=kb_1). dataset_ids = []. for dataset in datasets: dataset_ids.append(dataset.id). assistant = rag_object.create_chat(Miss R, dataset_ids=dataset_ids)"
+    ],
+    "language": "ru",
+    "question_id": "q020",
+    "topic": "api"
+  },
+  {
+    "query": "What is the Text processing component and how does it work?",
+    "golden_spans": [
+      "A Text processing component merges or splits texts.",
+      "Method: Split: Split the text. Merge: Merge the text.",
+      "Split_ref: Appears only when you select Split as method. The variable to be split. Type / to quickly insert variables.",
+      "Script: Template for the merge. Appears only when you select Merge as method. Type / to quickly insert variables.",
+      "Delimiters: The delimiter(s) used to split or merge the text."
+    ],
+    "language": "en",
+    "question_id": "q021",
+    "topic": "agents"
+  },
+  {
+    "query": "Что такое компонент Text processing и как он работает?",
+    "golden_spans": [
+      "A Text processing component merges or splits texts.",
+      "Method: Split: Split the text. Merge: Merge the text.",
+      "Split_ref: Appears only when you select Split as method. The variable to be split. Type / to quickly insert variables.",
+      "Script: Template for the merge. Appears only when you select Merge as method. Type / to quickly insert variables.",
+      "Delimiters: The delimiter(s) used to split or merge the text."
+    ],
+    "language": "ru",
+    "question_id": "q021",
+    "topic": "agents"
+  },
+  {
+    "query": "How do I retrieve chunks using the Python API?",
+    "golden_spans": [
+      "RAGFlow.retrieve(question:str=, dataset_ids:list[str]=None, document_ids=list[str]=None, page:int=1, page_size:int=30, similarity_threshold:float=0.2, vector_similarity_weight:float=0.3, top_k:int=1024,rerank_id:str=None,keyword:bool=False,cross_languages:list[str]=None,metadata_condition: dict=None) -> list[Chunk]",
+      "Retrieves chunks from specified datasets. Parameters: question: str, Required. The user query or query keywords. Defaults to . dataset_ids: list[str], Required. The IDs of the datasets to search. Defaults to None.",
+      "Similarity_threshold: float. The minimum similarity score. Defaults to 0.2. vector_similarity_weight: float. The weight of vector cosine similarity. Defaults to 0.3. If x represents the vector cosine similarity, then (1 - x) is the term similarity weight."
+    ],
+    "language": "en",
+    "question_id": "q022",
+    "topic": "api"
+  },
+  {
+    "query": "Как получить чанки с помощью Python API?",
+    "golden_spans": [
+      "RAGFlow.retrieve(question:str=, dataset_ids:list[str]=None, document_ids=list[str]=None, page:int=1, page_size:int=30, similarity_threshold:float=0.2, vector_similarity_weight:float=0.3, top_k:int=1024,rerank_id:str=None,keyword:bool=False,cross_languages:list[str]=None,metadata_condition: dict=None) -> list[Chunk]",
+      "Retrieves chunks from specified datasets. Parameters: question: str, Required. The user query or query keywords. Defaults to . dataset_ids: list[str], Required. The IDs of the datasets to search. Defaults to None.",
+      "Similarity_threshold: float. The minimum similarity score. Defaults to 0.2. vector_similarity_weight: float. The weight of vector cosine similarity. Defaults to 0.3. If x represents the vector cosine similarity, then (1 - x) is the term similarity weight."
+    ],
+    "language": "ru",
+    "question_id": "q022",
+    "topic": "api"
+  },
+  {
+    "query": "What are the prerequisites for launching RAGFlow from source?",
+    "golden_spans": [
+      "Target audience: Developers who have added new features or modified existing code and wish to debug using the source code, provided that their machine has the target deployment environment set up.",
+      "Prerequisites: CPU ≥ 4 cores, RAM ≥ 16 GB, Disk ≥ 50 GB, Docker ≥ 24.0.0 & Docker Compose ≥ v2.26.1",
+      "If you have not installed Docker on your local machine (Windows, Mac, or Linux), see the Install Docker Engine guide."
+    ],
+    "language": "en",
+    "question_id": "q023",
+    "topic": "deployment"
+  },
+  {
+    "query": "Какие предварительные требования для запуска RAGFlow из исходного кода?",
+    "golden_spans": [
+      "Target audience: Developers who have added new features or modified existing code and wish to debug using the source code, provided that their machine has the target deployment environment set up.",
+      "Prerequisites: CPU ≥ 4 cores, RAM ≥ 16 GB, Disk ≥ 50 GB, Docker ≥ 24.0.0 & Docker Compose ≥ v2.26.1",
+      "If you have not installed Docker on your local machine (Windows, Mac, or Linux), see the Install Docker Engine guide."
+    ],
+    "language": "ru",
+    "question_id": "q023",
+    "topic": "deployment"
+  },
+  {
+    "query": "How do I enable multi-turn optimization in chat assistants?",
+    "golden_spans": [
+      "Yes, we support enhancing user queries based on existing context of an ongoing conversation:",
+      "On the Chat page, hover over the desired assistant and select Edit. In the Chat Configuration popup, click the Prompt engine tab. Switch on Multi-turn optimization to enable this feature."
+    ],
+    "language": "en",
+    "question_id": "q024",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "Как включить многооборотную оптимизацию в чат-ассистентах?",
+    "golden_spans": [
+      "Yes, we support enhancing user queries based on existing context of an ongoing conversation:",
+      "On the Chat page, hover over the desired assistant and select Edit. In the Chat Configuration popup, click the Prompt engine tab. Switch on Multi-turn optimization to enable this feature."
+    ],
+    "language": "ru",
+    "question_id": "q024",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "What is the MCP server and what tools does it provide?",
+    "golden_spans": [
+      "The MCP server currently offers a specialized tool to assist users in searching for relevant information powered by RAGFlow DeepDoc technology:",
+      "retrieve: Fetches relevant chunks from specified dataset_ids and optional document_ids using the RAGFlow retrieve interface, based on a given question. Details of all available datasets, namely, id and description, are provided within the tool description for each individual dataset."
+    ],
+    "language": "en",
+    "question_id": "q025",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "Что такое MCP сервер и какие инструменты он предоставляет?",
+    "golden_spans": [
+      "The MCP server currently offers a specialized tool to assist users in searching for relevant information powered by RAGFlow DeepDoc technology:",
+      "retrieve: Fetches relevant chunks from specified dataset_ids and optional document_ids using the RAGFlow retrieve interface, based on a given question. Details of all available datasets, namely, id and description, are provided within the tool description for each individual dataset."
+    ],
+    "language": "ru",
+    "question_id": "q025",
+    "topic": "advanced_features"
+  },
+  {
+    "query": "How do I configure rerank models in retrieval?",
+    "golden_spans": [
+      "Rerank model: If left empty, RAGFlow will use a combination of weighted keyword similarity and weighted vector cosine similarity. If a rerank model is selected, weighted keyword similarity will be combined with weighted vector reranking score.",
+      "Using a rerank model will significantly increase the time to receive a response.",
+      "If a rerank model is selected, a combination of weighted keyword similarity and weighted reranking score will be used for retrieval."
+    ],
+    "language": "en",
+    "question_id": "q026",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "Как настроить модели ранжирования в поиске?",
+    "golden_spans": [
+      "Rerank model: If left empty, RAGFlow will use a combination of weighted keyword similarity and weighted vector cosine similarity. If a rerank model is selected, weighted keyword similarity will be combined with weighted vector reranking score.",
+      "Using a rerank model will significantly increase the time to receive a response.",
+      "If a rerank model is selected, a combination of weighted keyword similarity and weighted reranking score will be used for retrieval."
+    ],
+    "language": "ru",
+    "question_id": "q026",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "What are the default similarity threshold and vector similarity weight values?",
+    "golden_spans": [
+      "Similarity threshold: Chunks with similarities below the threshold will be filtered. By default, it is set to 0.2.",
+      "Vector similarity weight: The percentage by which vector similarity contributes to the overall score. By default, it is set to 0.3.",
+      "This parameter sets the weight of vector similarity in the composite similarity score. The total of the two weights must equal 1.0. Its default value is 0.3, which means the weight of keyword similarity in a combined search is 1 - 0.3 = 0.7."
+    ],
+    "language": "en",
+    "question_id": "q027",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "Какие значения по умолчанию для порога схожести и веса векторной схожести?",
+    "golden_spans": [
+      "Similarity threshold: Chunks with similarities below the threshold will be filtered. By default, it is set to 0.2.",
+      "Vector similarity weight: The percentage by which vector similarity contributes to the overall score. By default, it is set to 0.3.",
+      "This parameter sets the weight of vector similarity in the composite similarity score. The total of the two weights must equal 1.0. Its default value is 0.3, which means the weight of keyword similarity in a combined search is 1 - 0.3 = 0.7."
+    ],
+    "language": "ru",
+    "question_id": "q027",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "How do I converse with a chat assistant using the Python API?",
+    "golden_spans": [
+      "Session.ask(question: str = , stream: bool = False, **kwargs) -> Optional[Message, iter[Message]]",
+      "Asks a specified chat assistant a question to start an AI-powered conversation.",
+      "Parameters: question: str, Required. The question to start an AI-powered conversation. Default to . stream: bool. Indicates whether to output responses in a streaming way: True: Enable streaming (default). False: Disable streaming.",
+      "Returns: A Message object containing the response to the question if stream is set to False. An iterator containing multiple message objects (iter[Message]) if stream is set to True"
+    ],
+    "language": "en",
+    "question_id": "q028",
+    "topic": "api"
+  },
+  {
+    "query": "Как общаться с чат-ассистентом с помощью Python API?",
+    "golden_spans": [
+      "Session.ask(question: str = , stream: bool = False, **kwargs) -> Optional[Message, iter[Message]]",
+      "Asks a specified chat assistant a question to start an AI-powered conversation.",
+      "Parameters: question: str, Required. The question to start an AI-powered conversation. Default to . stream: bool. Indicates whether to output responses in a streaming way: True: Enable streaming (default). False: Disable streaming.",
+      "Returns: A Message object containing the response to the question if stream is set to False. An iterator containing multiple message objects (iter[Message]) if stream is set to True"
+    ],
+    "language": "ru",
+    "question_id": "q028",
+    "topic": "api"
+  },
+  {
+    "query": "What is the difference between uploading files directly to datasets vs file management?",
+    "golden_spans": [
+      "RAGFlow's File Management allows you to link a file to multiple datasets, in which case each target dataset holds a reference to the file. In Knowledge Base, you are also given the option of uploading a single file or a folder of files (bulk upload) from your local machine to a dataset, in which case the dataset holds file copies.",
+      "While uploading files directly to a dataset seems more convenient, we highly recommend uploading files to File Management and then linking them to the target datasets. This way, you can avoid permanently deleting files uploaded to the dataset.",
+      "Compared to uploading files directly to various datasets, uploading them to RAGFlow's file management and then linking them to different datasets is not an unnecessary step, particularly when you want to delete some parsed files or an entire dataset but retain the original files."
+    ],
+    "language": "en",
+    "question_id": "q029",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "В чем разница между загрузкой файлов напрямую в датасеты и управлением файлами?",
+    "golden_spans": [
+      "RAGFlow's File Management allows you to link a file to multiple datasets, in which case each target dataset holds a reference to the file. In Knowledge Base, you are also given the option of uploading a single file or a folder of files (bulk upload) from your local machine to a dataset, in which case the dataset holds file copies.",
+      "While uploading files directly to a dataset seems more convenient, we highly recommend uploading files to File Management and then linking them to the target datasets. This way, you can avoid permanently deleting files uploaded to the dataset.",
+      "Compared to uploading files directly to various datasets, uploading them to RAGFlow's file management and then linking them to different datasets is not an unnecessary step, particularly when you want to delete some parsed files or an entire dataset but retain the original files."
+    ],
+    "language": "ru",
+    "question_id": "q029",
+    "topic": "dataset_configuration"
+  },
+  {
+    "query": "How do I troubleshoot document parsing issues in RAGFlow?",
+    "golden_spans": [
+      "Why does my document parsing stall at under one percent? Click the red cross beside the 'parsing status' bar, then restart the parsing process to see if the issue remains. If the issue persists and your RAGFlow is deployed locally, try the following:",
+      "Check the log of your RAGFlow server to see if it is running properly: docker logs -f ragflow-server. Check if the task_executor.py process exists. Check if your RAGFlow server can access hf-mirror.com or huggingface.com.",
+      "Why does my pdf parsing stall near completion, while the log does not show any error? Click the red cross beside the 'parsing status' bar, then restart the parsing process to see if the issue remains. If the issue persists and your RAGFlow is deployed locally, the parsing process is likely killed due to insufficient RAM. Try increasing your memory allocation by increasing the MEM_LIMIT value in docker/.env."
+    ],
+    "language": "en",
+    "question_id": "q030",
+    "topic": "deployment"
+  },
+  {
+    "query": "Как устранить проблемы с парсингом документов в RAGFlow?",
+    "golden_spans": [
+      "Why does my document parsing stall at under one percent? Click the red cross beside the 'parsing status' bar, then restart the parsing process to see if the issue remains. If the issue persists and your RAGFlow is deployed locally, try the following:",
+      "Check the log of your RAGFlow server to see if it is running properly: docker logs -f ragflow-server. Check if the task_executor.py process exists. Check if your RAGFlow server can access hf-mirror.com or huggingface.com.",
+      "Why does my pdf parsing stall near completion, while the log does not show any error? Click the red cross beside the 'parsing status' bar, then restart the parsing process to see if the issue remains. If the issue persists and your RAGFlow is deployed locally, the parsing process is likely killed due to insufficient RAM. Try increasing your memory allocation by increasing the MEM_LIMIT value in docker/.env."
+    ],
+    "language": "ru",
+    "question_id": "q030",
+    "topic": "deployment"
+  }
+]

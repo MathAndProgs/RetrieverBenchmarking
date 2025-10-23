@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-release_notes" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.1.1">
+<title data-rh="true">Releases | RAGFlow</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://ragflow.io/img/ragflow-social-card.png"><meta data-rh="true" name="twitter:image" content="https://ragflow.io/img/ragflow-social-card.png"><meta data-rh="true" property="og:url" content="https://ragflow.io/docs/dev/release_notes"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Releases | RAGFlow"><meta data-rh="true" name="description" content="Key features, improvements and bug fixes in the latest releases."><meta data-rh="true" property="og:description" content="Key features, improvements and bug fixes in the latest releases."><link data-rh="true" rel="icon" href="/img/logo.svg"><link data-rh="true" rel="canonical" href="https://ragflow.io/docs/dev/release_notes"><link data-rh="true" rel="alternate" href="https://ragflow.io/docs/dev/release_notes" hreflang="en"><link data-rh="true" rel="alternate" href="https://ragflow.io/docs/dev/release_notes" hreflang="x-default"><link rel="alternate" type="application/rss+xml" href="/blog/rss.xml" title="RAGFlow RSS Feed">
+<link rel="alternate" type="application/atom+xml" href="/blog/atom.xml" title="RAGFlow Atom Feed"><link rel="stylesheet" href="/assets/css/styles.f07279f5.css">
+<script src="/assets/js/runtime~main.26205036.js" defer="defer"></script>
+<script src="/assets/js/main.0ecf99be.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<script>!function(){function t(t){document.documentElement.setAttribute("data-theme",t)}var e=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return localStorage.getItem("theme")}catch(t){}}();t(null!==e?e:"light")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="navbar navbar--fixed-top navbarHideable_m1mJ"><div class="navbar__inner"><div class="navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/"><div class="navbar__logo"><img src="/img/logo.svg" alt="RAGFlow" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/img/logo.svg" alt="RAGFlow" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">RAGFlow</b></a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/docs/dev/">Docs</a><a class="navbar__item navbar__link" href="/blog">Blog</a><a href="https://github.com/infiniflow/ragflow" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link header-github-link" aria-label="GitHub repo"></a><a href="https://github.com/infiniflow/ragflow" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link"><div><div><svg width="14" height="14" viewBox="0 0 10 11" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M5 1.198c.159 0 .303.09.374.232l1.19 2.412 2.663.39a.417.417 0 0 1 .23.71L7.531 6.82l.455 2.65a.417.417 0 0 1-.605.44L5 8.655 2.619 9.908a.417.417 0 0 1-.605-.439l.455-2.65L.543 4.942a.417.417 0 0 1 .23-.71l2.663-.39 1.19-2.412A.417.417 0 0 1 5 1.198Zm0 1.358-.914 1.851a.417.417 0 0 1-.313.228l-2.044.3 1.478 1.44a.417.417 0 0 1 .12.368l-.349 2.035 1.828-.961a.417.417 0 0 1 .388 0l1.828.96-.35-2.034a.417.417 0 0 1 .12-.368l1.48-1.44-2.045-.3a.417.417 0 0 1-.313-.228L5 2.556Z" fill="currentColor"></path></svg><span> <!-- --> stars</span></div></div></a></div><div class="navbar__items navbar__items--right"><div class="navbar__item dropdown dropdown--hoverable dropdown--right"><a aria-current="page" class="navbar__link active" aria-haspopup="true" aria-expanded="false" role="button" href="/docs/dev/">DEV</a><ul class="dropdown__menu"><li><a aria-current="page" class="dropdown__link dropdown__link--active" href="/docs/dev/release_notes">DEV</a></li><li><a class="dropdown__link" href="/docs/v0.21.0/release_notes">v0.21.0</a></li></ul></div><a href="https://twitter.com/infiniflowai" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link header-twitter-link" aria-label="Twitter"></a><a href="https://discord.gg/NjYzJD3GM3" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link header-discord-link" aria-label="RAGFlow on Discord"></a><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd sidebarWithHideableNavbar_wUlq"><a tabindex="-1" class="sidebarLogo_isFc" href="/"><img src="/img/logo.svg" alt="RAGFlow" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/img/logo.svg" alt="RAGFlow" class="themedComponent_mlkZ themedComponent--dark_xIcU"><b>RAGFlow</b></a><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/dev/">Get started</a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/dev/configurations">Configuration</a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" href="/docs/dev/release_notes">Releases</a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist" aria-expanded="false" href="/docs/dev/category/guides">Guides</a><button aria-label="Expand sidebar category &#x27;Guides&#x27;" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist" aria-expanded="false" href="/docs/dev/category/developers">Developers</a><button aria-label="Expand sidebar category &#x27;Developers&#x27;" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist" aria-expanded="false" href="/docs/dev/category/references">References</a><button aria-label="Expand sidebar category &#x27;References&#x27;" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist" aria-expanded="false" href="/docs/dev/category/contribution">Contribution</a><button aria-label="Expand sidebar category &#x27;Contribution&#x27;" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/dev/faq">FAQs</a></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs" itemscope="" itemtype="https://schema.org/BreadcrumbList"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li itemscope="" itemprop="itemListElement" itemtype="https://schema.org/ListItem" class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link" itemprop="name">Releases</span><meta itemprop="position" content="1"></li></ul></nav><span class="theme-doc-version-badge badge badge--secondary">Version: DEV</span><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><h1>Releases</h1>
+<p>Key features, improvements and bug fixes in the latest releases.</p>
+<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>info</div><div class="admonitionContent_BuS1"><p>Each RAGFlow release is available in two editions:</p><ul>
+<li><strong>Slim edition</strong>: excludes built-in embedding models and is identified by a <strong>-slim</strong> suffix added to the version name. Example: <code>infiniflow/ragflow:v0.21.0-slim</code></li>
+<li><strong>Full edition</strong>: includes built-in embedding models and has no suffix added to the version name. Example: <code>infiniflow/ragflow:v0.21.0</code></li>
+</ul></div></div>
+<div class="theme-admonition theme-admonition-danger admonition_xJq3 alert alert--danger"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 12 16"><path fill-rule="evenodd" d="M5.05.31c.81 2.17.41 3.38-.52 4.31C3.55 5.67 1.98 6.45.9 7.98c-1.45 2.05-1.7 6.53 3.53 7.7-2.2-1.16-2.67-4.52-.3-6.61-.61 2.03.53 3.33 1.94 2.86 1.39-.47 2.3.53 2.27 1.67-.02.78-.31 1.44-1.13 1.81 3.42-.59 4.78-3.42 4.78-5.56 0-2.84-2.53-3.22-1.25-5.61-1.52.13-2.03 1.13-1.89 2.75.09 1.08-1.02 1.8-1.86 1.33-.67-.41-.66-1.19-.06-1.78C8.18 5.31 8.68 2.45 5.05.32L5.03.3l.02.01z"></path></svg></span>IMPORTANT</div><div class="admonitionContent_BuS1"><p>The embedding models included in a full edition are:</p><ul>
+<li>BAAI/bge-large-zh-v1.5</li>
+<li>maidalun1020/bce-embedding-base_v1</li>
+</ul><p>These two embedding models are optimized specifically for English and Chinese, so performance may be compromised if you use them to embed documents in other languages.</p></div></div>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0210">v0.21.0<a href="#v0210" class="hash-link" aria-label="Direct link to v0.21.0" title="Direct link to v0.21.0">​</a></h2>
+<p>Released on October 15, 2025.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features">New features<a href="#new-features" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Orchestratable ingestion pipeline: Supports customized data ingestion and cleansing workflows, enabling users to flexibly design their data flows or directly apply the official data flow templates on the canvas.</li>
+<li>GraphRAG &amp; RAPTOR write process optimized: Replaces the automatic incremental build process with manual batch building, significantly reducing construction overhead.</li>
+<li>Long-context RAG: Automatically generates document-level table of contents (TOC) structures to mitigate context loss caused by inaccurate or excessive chunking, substantially improving retrieval quality. This feature is now available via a TOC extraction template. See <a href="/docs/dev/enable_table_of_contents">here</a>.</li>
+<li>Video file parsing: Expands the system&#x27;s multimodal data processing capabilities by supporting video file parsing.</li>
+<li>Admin CLI: Introduces a new command-line tool for system administration, allowing users to manage and monitor RAGFlow&#x27;s service status via command line.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="improvements">Improvements<a href="#improvements" class="hash-link" aria-label="Direct link to Improvements" title="Direct link to Improvements">​</a></h3>
+<ul>
+<li>Redesigns RAGFlow&#x27;s Login and Registration pages.</li>
+<li>Upgrades RAGFlow&#x27;s document engine Infinity to v0.6.0.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="added-models">Added models<a href="#added-models" class="hash-link" aria-label="Direct link to Added models" title="Direct link to Added models">​</a></h3>
+<ul>
+<li>Tongyi Qwen 3 series</li>
+<li>Claude Sonnet 4.5</li>
+<li>Meituan LongCat-Flash-Thinking</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-agent-templates">New agent templates<a href="#new-agent-templates" class="hash-link" aria-label="Direct link to New agent templates" title="Direct link to New agent templates">​</a></h3>
+<ul>
+<li>Company Research Report Deep Dive Agent: Designed for financial institutions to help analysts quickly organize information, generate research reports, and make investment decisions.</li>
+<li>Orchestratable Ingestion Pipeline Template: Allows users to apply this template on the canvas to rapidly establish standardized data ingestion and cleansing processes.</li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0205">v0.20.5<a href="#v0205" class="hash-link" aria-label="Direct link to v0.20.5" title="Direct link to v0.20.5">​</a></h2>
+<p>Released on September 10, 2025.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="improvements-1">Improvements<a href="#improvements-1" class="hash-link" aria-label="Direct link to Improvements" title="Direct link to Improvements">​</a></h3>
+<ul>
+<li>Agent:<!-- -->
+<ul>
+<li>Agent Performance Optimized: Improves planning and reflection speed for simple tasks; optimizes concurrent tool calls for parallelizable scenarios, significantly reducing overall response time.</li>
+<li>Four framework-level prompt blocks are available in the <strong>System prompt</strong> section, enabling customization and overriding of prompts at the framework level, thereby enhancing flexibility and control. See <a href="/docs/dev/agent_component#system-prompt">here</a>.</li>
+<li><strong>Execute SQL</strong> component enhanced: Replaces the original variable reference component with a text input field, allowing users to write free-form SQL queries and reference variables. See <a href="/docs/dev/execute_sql">here</a>.</li>
+</ul>
+</li>
+<li>Chat: Re-enables <strong>Reasoning</strong> and <strong>Cross-language search</strong>.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="added-models-1">Added models<a href="#added-models-1" class="hash-link" aria-label="Direct link to Added models" title="Direct link to Added models">​</a></h3>
+<ul>
+<li>Meituan LongCat</li>
+<li>Kimi: kimi-k2-turbo-preview and kimi-k2-0905-preview</li>
+<li>Qwen: qwen3-max-preview</li>
+<li>SiliconFlow: DeepSeek V3.1</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="fixed-issues">Fixed issues<a href="#fixed-issues" class="hash-link" aria-label="Direct link to Fixed issues" title="Direct link to Fixed issues">​</a></h3>
+<ul>
+<li>Dataset: Deleted files remained searchable.</li>
+<li>Chat: Unable to chat with an Ollama model.</li>
+<li>Agent:<!-- -->
+<ul>
+<li>A <strong>Cite</strong> toggle failure.</li>
+<li>An Agent in task mode still required a dialogue to trigger.</li>
+<li>Repeated answers in multi-turn dialogues.</li>
+<li>Duplicate summarization of parallel execution results.</li>
+</ul>
+</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="api-changes">API changes<a href="#api-changes" class="hash-link" aria-label="Direct link to API changes" title="Direct link to API changes">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="http-apis">HTTP APIs<a href="#http-apis" class="hash-link" aria-label="Direct link to HTTP APIs" title="Direct link to HTTP APIs">​</a></h4>
+<ul>
+<li>Adds a body parameter <code>&quot;metadata_condition&quot;</code> to the <a href="/docs/dev/http_api_reference#retrieve-chunks">Retrieve chunks</a> method, enabling metadata-based chunk filtering during retrieval. <a href="https://github.com/infiniflow/ragflow/pull/9877" target="_blank" rel="noopener noreferrer">#9877</a></li>
+</ul>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="python-apis">Python APIs<a href="#python-apis" class="hash-link" aria-label="Direct link to Python APIs" title="Direct link to Python APIs">​</a></h4>
+<ul>
+<li>Adds a parameter <code>metadata_condition</code> to the <a href="/docs/dev/python_api_reference#retrieve-chunks">Retrieve chunks</a> method, enabling metadata-based chunk filtering during retrieval. <a href="https://github.com/infiniflow/ragflow/pull/9877" target="_blank" rel="noopener noreferrer">#9877</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0204">v0.20.4<a href="#v0204" class="hash-link" aria-label="Direct link to v0.20.4" title="Direct link to v0.20.4">​</a></h2>
+<p>Released on August 27, 2025.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="improvements-2">Improvements<a href="#improvements-2" class="hash-link" aria-label="Direct link to Improvements" title="Direct link to Improvements">​</a></h3>
+<ul>
+<li>Agent component: Completes Chinese localization for the Agent component.</li>
+<li>Introduces the <code>ENABLE_TIMEOUT_ASSERTION</code> environment variable to enable or disable timeout assertions for file parsing tasks.</li>
+<li>Dataset:<!-- -->
+<ul>
+<li>Improves Markdown file parsing, with AST support to avoid unintended chunking.</li>
+<li>Enhances HTML parsing, supporting bs4-based HTML tag traversal.</li>
+</ul>
+</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="added-models-2">Added models<a href="#added-models-2" class="hash-link" aria-label="Direct link to Added models" title="Direct link to Added models">​</a></h3>
+<p>ZHIPU GLM-4.5</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-agent-templates-1">New Agent templates<a href="#new-agent-templates-1" class="hash-link" aria-label="Direct link to New Agent templates" title="Direct link to New Agent templates">​</a></h3>
+<p>Ecommerce Customer Service Workflow: A template designed to handle enquiries about product features and multi-product comparisons using the internal dataset, as well as to manage installation appointment bookings.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="fixed-issues-1">Fixed issues<a href="#fixed-issues-1" class="hash-link" aria-label="Direct link to Fixed issues" title="Direct link to Fixed issues">​</a></h3>
+<ul>
+<li>Dataset:<!-- -->
+<ul>
+<li>Unable to share resources with the team.</li>
+<li>Inappropriate restrictions on the number and size of uploaded files.</li>
+</ul>
+</li>
+<li>Chat:<!-- -->
+<ul>
+<li>Unable to preview referenced files in responses.</li>
+<li>Unable to send out messages after file uploads.</li>
+</ul>
+</li>
+<li>An OAuth2 authentication failure.</li>
+<li>A logical error in multi-conditioned metadata searches within a dataset.</li>
+<li>Citations infinitely increased in multi-turn conversations.</li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0203">v0.20.3<a href="#v0203" class="hash-link" aria-label="Direct link to v0.20.3" title="Direct link to v0.20.3">​</a></h2>
+<p>Released on August 20, 2025.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="improvements-3">Improvements<a href="#improvements-3" class="hash-link" aria-label="Direct link to Improvements" title="Direct link to Improvements">​</a></h3>
+<ul>
+<li>Revamps the user interface for the <strong>Datasets</strong>, <strong>Chat</strong>, and <strong>Search</strong> pages.</li>
+<li>Search and Chat: Introduces document-level metadata filtering, allowing automatic or manual filtering during chats or searches.</li>
+<li>Search: Supports creating search apps tailored to various business scenarios</li>
+<li>Chat: Supports comparing answer performance of up to three chat model settings on a single <strong>Chat</strong> page.</li>
+<li>Agent:<!-- -->
+<ul>
+<li>Implements a toggle in the <strong>Agent</strong> component to enable or disable citation.</li>
+<li>Introduces a drag-and-drop method for creating components.</li>
+</ul>
+</li>
+<li>Documentation: Corrects inaccuracies in the API reference.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-agent-templates-2">New Agent templates<a href="#new-agent-templates-2" class="hash-link" aria-label="Direct link to New Agent templates" title="Direct link to New Agent templates">​</a></h3>
+<ul>
+<li>Report Agent: A template for generating summary reports in internal question-answering scenarios, supporting the display of tables and formulae.  <a href="https://github.com/infiniflow/ragflow/pull/9427" target="_blank" rel="noopener noreferrer">#9427</a></li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="fixed-issues-2">Fixed issues<a href="#fixed-issues-2" class="hash-link" aria-label="Direct link to Fixed issues" title="Direct link to Fixed issues">​</a></h3>
+<ul>
+<li>The timeout mechanism introduced in v0.20.0 caused tasks like GraphRAG to halt.</li>
+<li>Predefined opening greeting in the <strong>Agent</strong> component was missing during conversations.</li>
+<li>An automatic line break issue in the prompt editor.</li>
+<li>A memory leak issue caused by PyPDF. <a href="https://github.com/infiniflow/ragflow/pull/9469" target="_blank" rel="noopener noreferrer">#9469</a></li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="api-changes-1">API changes<a href="#api-changes-1" class="hash-link" aria-label="Direct link to API changes" title="Direct link to API changes">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="deprecated">Deprecated<a href="#deprecated" class="hash-link" aria-label="Direct link to Deprecated" title="Direct link to Deprecated">​</a></h4>
+<p><a href="/docs/dev/http_api_reference#create-session-with-agent">Create session with agent</a></p>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0201">v0.20.1<a href="#v0201" class="hash-link" aria-label="Direct link to v0.20.1" title="Direct link to v0.20.1">​</a></h2>
+<p>Released on August 8, 2025.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-1">New Features<a href="#new-features-1" class="hash-link" aria-label="Direct link to New Features" title="Direct link to New Features">​</a></h3>
+<ul>
+<li>The <strong>Retrieval</strong> component now supports the dynamic specification of dataset names using variables.</li>
+<li>The user interface now includes a French language option.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="added-models-3">Added Models<a href="#added-models-3" class="hash-link" aria-label="Direct link to Added Models" title="Direct link to Added Models">​</a></h3>
+<ul>
+<li>GPT-5</li>
+<li>Claude 4.1</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-agent-templates-both-workflow-and-agentic">New agent templates (both workflow and agentic)<a href="#new-agent-templates-both-workflow-and-agentic" class="hash-link" aria-label="Direct link to New agent templates (both workflow and agentic)" title="Direct link to New agent templates (both workflow and agentic)">​</a></h3>
+<ul>
+<li>SQL Assistant Workflow: Empowers non-technical teams (e.g., operations, product) to independently query business data.</li>
+<li>Choose Your Knowledge Base Workflow: Lets users select a dataset to query during conversations. <a href="https://github.com/infiniflow/ragflow/pull/9325" target="_blank" rel="noopener noreferrer">#9325</a></li>
+<li>Choose Your Knowledge Base Agent: Delivers higher-quality responses with extended reasoning time, suited for complex queries. <a href="https://github.com/infiniflow/ragflow/pull/9325" target="_blank" rel="noopener noreferrer">#9325</a></li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="fixed-issues-3">Fixed Issues<a href="#fixed-issues-3" class="hash-link" aria-label="Direct link to Fixed Issues" title="Direct link to Fixed Issues">​</a></h3>
+<ul>
+<li>The <strong>Agent</strong> component was unable to invoke models installed via vLLM.</li>
+<li>Agents could not be shared with the team.</li>
+<li>Embedding an Agent into a webpage was not functioning properly.</li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0200">v0.20.0<a href="#v0200" class="hash-link" aria-label="Direct link to v0.20.0" title="Direct link to v0.20.0">​</a></h2>
+<p>Released on August 4, 2025.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="compatibility-changes">Compatibility changes<a href="#compatibility-changes" class="hash-link" aria-label="Direct link to Compatibility changes" title="Direct link to Compatibility changes">​</a></h3>
+<p>From v0.20.0 onwards, Agents are no longer compatible with earlier versions, and all existing Agents from previous versions must be rebuilt following the upgrade.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-2">New features<a href="#new-features-2" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Unified orchestration of both Agents and Workflows.</li>
+<li>A comprehensive refactor of the Agent, greatly enhancing its capabilities and usability, with support for Multi-Agent configurations, planning and reflection, and visual functionalities.</li>
+<li>Fully implemented MCP functionality, allowing for MCP Server import, Agents functioning as MCP Clients, and RAGFlow itself operating as an MCP Server.</li>
+<li>Access to runtime logs for Agents.</li>
+<li>Chat histories with Agents available through the management panel.</li>
+<li>Integration of a new, more robust version of Infinity, enabling the auto-tagging functionality with Infinity as the underlying document engine.</li>
+<li>An OpenAI-compatible API that supports file reference information.</li>
+<li>Support for new models, including Kimi K2, Grok 4, and Voyage embedding.</li>
+<li>RAGFlow’s codebase is now mirrored on Gitee.</li>
+<li>Introduction of a new model provider, Gitee AI.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-agent-templates-introduced">New agent templates introduced<a href="#new-agent-templates-introduced" class="hash-link" aria-label="Direct link to New agent templates introduced" title="Direct link to New agent templates introduced">​</a></h3>
+<ul>
+<li>Multi-Agent based Deep Research: Collaborative Agent teamwork led by a Lead Agent with multiple Subagents, distinct from traditional workflow orchestration.</li>
+<li>An intelligent Q&amp;A chatbot leveraging internal datasets, designed for customer service and training scenarios.</li>
+<li>A resume analysis template used by the RAGFlow team to screen, analyze, and record candidate information.</li>
+<li>A blog generation workflow that transforms raw ideas into SEO-friendly blog content.</li>
+<li>An intelligent customer service workflow.</li>
+<li>A user feedback analysis template that directs user feedback to appropriate teams through semantic analysis.</li>
+<li>Trip Planner: Uses web search and map MCP servers to assist with travel planning.</li>
+<li>Image Lingo: Translates content from uploaded photos.</li>
+<li>An information search assistant that retrieves answers from both internal datasets and the web.</li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0191">v0.19.1<a href="#v0191" class="hash-link" aria-label="Direct link to v0.19.1" title="Direct link to v0.19.1">​</a></h2>
+<p>Released on June 23, 2025.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="fixed-issues-4">Fixed issues<a href="#fixed-issues-4" class="hash-link" aria-label="Direct link to Fixed issues" title="Direct link to Fixed issues">​</a></h3>
+<ul>
+<li>A memory leak issue during high-concurrency requests.</li>
+<li>Large file parsing freezes when GraphRAG entity resolution is enabled. <a href="https://github.com/infiniflow/ragflow/pull/8223" target="_blank" rel="noopener noreferrer">#8223</a></li>
+<li>A context error occurring when using Sandbox in standalone mode. <a href="https://github.com/infiniflow/ragflow/pull/8340" target="_blank" rel="noopener noreferrer">#8340</a></li>
+<li>An excessive CPU usage issue caused by Ollama. <a href="https://github.com/infiniflow/ragflow/pull/8216" target="_blank" rel="noopener noreferrer">#8216</a></li>
+<li>A bug in the Code Component. <a href="https://github.com/infiniflow/ragflow/pull/7949" target="_blank" rel="noopener noreferrer">#7949</a></li>
+<li>Added support for models installed via Ollama or VLLM when creating a dataset through the API. <a href="https://github.com/infiniflow/ragflow/pull/8069" target="_blank" rel="noopener noreferrer">#8069</a></li>
+<li>Enabled role-based authentication for S3 bucket access. <a href="https://github.com/infiniflow/ragflow/pull/8149" target="_blank" rel="noopener noreferrer">#8149</a></li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="added-models-4">Added models<a href="#added-models-4" class="hash-link" aria-label="Direct link to Added models" title="Direct link to Added models">​</a></h3>
+<ul>
+<li>Qwen 3 Embedding. <a href="https://github.com/infiniflow/ragflow/pull/8184" target="_blank" rel="noopener noreferrer">#8184</a></li>
+<li>Voyage Multimodal 3. <a href="https://github.com/infiniflow/ragflow/pull/7987" target="_blank" rel="noopener noreferrer">#7987</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0190">v0.19.0<a href="#v0190" class="hash-link" aria-label="Direct link to v0.19.0" title="Direct link to v0.19.0">​</a></h2>
+<p>Released on May 26, 2025.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-3">New features<a href="#new-features-3" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li><a href="/docs/dev/glossary#cross-language-search">Cross-language search</a> is supported in the Knowledge and Chat modules, enhancing search accuracy and user experience in multilingual environments, such as in Chinese-English datasets.</li>
+<li>Agent component: A new Code component supports Python and JavaScript scripts, enabling developers to handle more complex tasks like dynamic data processing.</li>
+<li>Enhanced image display: Images in Chat and Search now render directly within responses, rather than as external references. Knowledge retrieval testing can retrieve images directly, instead of texts extracted from images.</li>
+<li>Claude 4 and ChatGPT o3: Developers can now use the newly released, most advanced Claude model and OpenAI’s latest ChatGPT o3 inference model.</li>
+</ul>
+<blockquote>
+<p>The following features have been contributed by our community:</p>
+</blockquote>
+<ul>
+<li>Agent component: Enables tool calling within the Generate Component. Thanks to <a href="https://github.com/notsyncing" target="_blank" rel="noopener noreferrer">notsyncing</a>.</li>
+<li>Markdown rendering: Image references in a markdown file can be displayed after chunking. Thanks to <a href="https://github.com/Woody-Hu" target="_blank" rel="noopener noreferrer">Woody-Hu</a>.</li>
+<li>Document engine support: OpenSearch can now be used as RAGFlow&#x27;s document engine. Thanks to <a href="https://github.com/pyyuhao" target="_blank" rel="noopener noreferrer">pyyuhao</a>.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="documentation">Documentation<a href="#documentation" class="hash-link" aria-label="Direct link to Documentation" title="Direct link to Documentation">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="added-documents">Added documents<a href="#added-documents" class="hash-link" aria-label="Direct link to Added documents" title="Direct link to Added documents">​</a></h4>
+<ul>
+<li><a href="/docs/dev/select_pdf_parser">Select PDF parser</a></li>
+<li><a href="/docs/dev/enable_excel2html">Enable Excel2HTML</a></li>
+<li><a href="/docs/dev/code_component">Code component</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0180">v0.18.0<a href="#v0180" class="hash-link" aria-label="Direct link to v0.18.0" title="Direct link to v0.18.0">​</a></h2>
+<p>Released on April 23, 2025.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="compatibility-changes-1">Compatibility changes<a href="#compatibility-changes-1" class="hash-link" aria-label="Direct link to Compatibility changes" title="Direct link to Compatibility changes">​</a></h3>
+<p>From this release onwards, built-in rerank models have been removed because they have minimal impact on retrieval rates but significantly increase retrieval time.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-4">New features<a href="#new-features-4" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>MCP server: enables access to RAGFlow&#x27;s datasets via MCP.</li>
+<li>DeepDoc supports adopting VLM model as a processing pipeline during document layout recognition, enabling in-depth analysis of images in PDF and DOCX files.</li>
+<li>OpenAI-compatible APIs: Agents can be called via OpenAI-compatible APIs.</li>
+<li>User registration control: administrators can enable or disable user registration through an environment variable.</li>
+<li>Team collaboration: Agents can be shared with team members.</li>
+<li>Agent version control: all updates are continuously logged and can be rolled back to a previous version via export.</li>
+</ul>
+<p><img decoding="async" loading="lazy" src="https://raw.githubusercontent.com/infiniflow/ragflow-docs/main/images/export_agent_as_json.jpg" alt="export_agent" class="img_ev3q"></p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="improvements-4">Improvements<a href="#improvements-4" class="hash-link" aria-label="Direct link to Improvements" title="Direct link to Improvements">​</a></h3>
+<ul>
+<li>Enhanced answer referencing: Citation accuracy in generated responses is improved.</li>
+<li>Enhanced question-answering experience: users can now manually stop streaming output during a conversation.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="documentation-1">Documentation<a href="#documentation-1" class="hash-link" aria-label="Direct link to Documentation" title="Direct link to Documentation">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="added-documents-1">Added documents<a href="#added-documents-1" class="hash-link" aria-label="Direct link to Added documents" title="Direct link to Added documents">​</a></h4>
+<ul>
+<li><a href="/docs/dev/set_page_rank">Set page rank</a></li>
+<li><a href="/docs/dev/enable_raptor">Enable RAPTOR</a></li>
+<li><a href="/docs/dev/set_chat_variables">Set variables for your chat assistant</a></li>
+<li><a href="/docs/dev/launch_mcp_server">Launch RAGFlow MCP server</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0172">v0.17.2<a href="#v0172" class="hash-link" aria-label="Direct link to v0.17.2" title="Direct link to v0.17.2">​</a></h2>
+<p>Released on March 13, 2025.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="compatibility-changes-2">Compatibility changes<a href="#compatibility-changes-2" class="hash-link" aria-label="Direct link to Compatibility changes" title="Direct link to Compatibility changes">​</a></h3>
+<ul>
+<li>Removes the <strong>Max_tokens</strong> setting from <strong>Chat configuration</strong>.</li>
+<li>Removes the <strong>Max_tokens</strong> setting from <strong>Generate</strong>, <strong>Rewrite</strong>, <strong>Categorize</strong>, <strong>Keyword</strong> agent components.</li>
+</ul>
+<p>From this release onwards, if you still see RAGFlow&#x27;s responses being cut short or truncated, check the <strong>Max_tokens</strong> setting of your model provider.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="improvements-5">Improvements<a href="#improvements-5" class="hash-link" aria-label="Direct link to Improvements" title="Direct link to Improvements">​</a></h3>
+<ul>
+<li>Adds OpenAI-compatible APIs.</li>
+<li>Introduces a German user interface.</li>
+<li>Accelerates knowledge graph extraction.</li>
+<li>Enables Tavily-based web search in the <strong>Retrieval</strong> agent component.</li>
+<li>Adds Tongyi-Qianwen QwQ models (OpenAI-compatible).</li>
+<li>Supports CSV files in the <strong>General</strong> chunking method.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="fixed-issues-5">Fixed issues<a href="#fixed-issues-5" class="hash-link" aria-label="Direct link to Fixed issues" title="Direct link to Fixed issues">​</a></h3>
+<ul>
+<li>Unable to add models via Ollama/Xinference, an issue introduced in v0.17.1.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="api-changes-2">API changes<a href="#api-changes-2" class="hash-link" aria-label="Direct link to API changes" title="Direct link to API changes">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="http-apis-1">HTTP APIs<a href="#http-apis-1" class="hash-link" aria-label="Direct link to HTTP APIs" title="Direct link to HTTP APIs">​</a></h4>
+<ul>
+<li><a href="/docs/dev/http_api_reference#openai-compatible-api">Create chat completion</a></li>
+</ul>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="python-apis-1">Python APIs<a href="#python-apis-1" class="hash-link" aria-label="Direct link to Python APIs" title="Direct link to Python APIs">​</a></h4>
+<ul>
+<li><a href="/docs/dev/python_api_reference#openai-compatible-api">Create chat completion</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0171">v0.17.1<a href="#v0171" class="hash-link" aria-label="Direct link to v0.17.1" title="Direct link to v0.17.1">​</a></h2>
+<p>Released on March 11, 2025.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="improvements-6">Improvements<a href="#improvements-6" class="hash-link" aria-label="Direct link to Improvements" title="Direct link to Improvements">​</a></h3>
+<ul>
+<li>Improves English tokenization quality.</li>
+<li>Improves the table extraction logic in Markdown document parsing.</li>
+<li>Updates SiliconFlow&#x27;s model list.</li>
+<li>Supports parsing XLS files (Excel 97-2003) with improved corresponding error handling.</li>
+<li>Supports Huggingface rerank models.</li>
+<li>Enables relative time expressions (&quot;now&quot;, &quot;yesterday&quot;, &quot;last week&quot;, &quot;next year&quot;, and more) in chat assistant and the <strong>Rewrite</strong> agent component.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="fixed-issues-6">Fixed issues<a href="#fixed-issues-6" class="hash-link" aria-label="Direct link to Fixed issues" title="Direct link to Fixed issues">​</a></h3>
+<ul>
+<li>A repetitive knowledge graph extraction issue.</li>
+<li>Issues with API calling.</li>
+<li>Options in the <strong>PDF parser</strong>, aka <strong>Document parser</strong>, dropdown are missing.</li>
+<li>A Tavily web search issue.</li>
+<li>Unable to preview diagrams or images in an AI chat.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="documentation-2">Documentation<a href="#documentation-2" class="hash-link" aria-label="Direct link to Documentation" title="Direct link to Documentation">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="added-documents-2">Added documents<a href="#added-documents-2" class="hash-link" aria-label="Direct link to Added documents" title="Direct link to Added documents">​</a></h4>
+<ul>
+<li><a href="/docs/dev/use_tag_sets">Use tag set</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0170">v0.17.0<a href="#v0170" class="hash-link" aria-label="Direct link to v0.17.0" title="Direct link to v0.17.0">​</a></h2>
+<p>Released on March 3, 2025.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-5">New features<a href="#new-features-5" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>AI chat: Implements Deep Research for agentic reasoning. To activate this, enable the <strong>Reasoning</strong> toggle under the <strong>Prompt engine</strong> tab of your chat assistant dialogue.</li>
+<li>AI chat: Leverages Tavily-based web search to enhance contexts in agentic reasoning. To activate this, enter the correct Tavily API key under the <strong>Assistant settings</strong> tab of your chat assistant dialogue.</li>
+<li>AI chat: Supports starting a chat without specifying datasets.</li>
+<li>AI chat: HTML files can also be previewed and referenced, in addition to PDF files.</li>
+<li>Dataset: Adds a <strong>PDF parser</strong>, aka <strong>Document parser</strong>, dropdown menu to dataset configurations. This includes a DeepDoc model option, which is time-consuming, a much faster <strong>naive</strong> option (plain text), which skips DLA (Document Layout Analysis), OCR (Optical Character Recognition), and TSR (Table Structure Recognition) tasks, and several currently <em>experimental</em> large model options. See <a href="/docs/dev/select_pdf_parser">here</a>.</li>
+<li>Agent component: <strong>(x)</strong> or a forward slash <code>/</code> can be used to insert available keys (variables) in the system prompt field of the <strong>Generate</strong> or <strong>Template</strong> component.</li>
+<li>Object storage: Supports using Aliyun OSS (Object Storage Service) as a file storage option.</li>
+<li>Models: Updates the supported model list for Tongyi-Qianwen (Qwen), adding DeepSeek-specific models; adds ModelScope as a model provider.</li>
+<li>APIs: Document metadata can be updated through an API.</li>
+</ul>
+<p>The following diagram illustrates the workflow of RAGFlow&#x27;s Deep Research:</p>
+<p><img decoding="async" loading="lazy" src="https://github.com/user-attachments/assets/f65d4759-4f09-4d9d-9549-c0e1fe907525" alt="Image" class="img_ev3q"></p>
+<p>The following is a screenshot of a conversation that integrates Deep Research:</p>
+<p><img decoding="async" loading="lazy" src="https://github.com/user-attachments/assets/165b88ff-1f5d-4fb8-90e2-c836b25e32e9" alt="Image" class="img_ev3q"></p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="api-changes-3">API changes<a href="#api-changes-3" class="hash-link" aria-label="Direct link to API changes" title="Direct link to API changes">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="http-apis-2">HTTP APIs<a href="#http-apis-2" class="hash-link" aria-label="Direct link to HTTP APIs" title="Direct link to HTTP APIs">​</a></h4>
+<p>Adds a body parameter <code>&quot;meta_fields&quot;</code> to the <a href="/docs/dev/http_api_reference#update-document">Update document</a> method.</p>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="python-apis-2">Python APIs<a href="#python-apis-2" class="hash-link" aria-label="Direct link to Python APIs" title="Direct link to Python APIs">​</a></h4>
+<p>Adds a key option <code>&quot;meta_fields&quot;</code> to the <a href="/docs/dev/python_api_reference#update-document">Update document</a> method.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="documentation-3">Documentation<a href="#documentation-3" class="hash-link" aria-label="Direct link to Documentation" title="Direct link to Documentation">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="added-documents-3">Added documents<a href="#added-documents-3" class="hash-link" aria-label="Direct link to Added documents" title="Direct link to Added documents">​</a></h4>
+<ul>
+<li><a href="/docs/dev/run_retrieval_test">Run retrieval test</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0160">v0.16.0<a href="#v0160" class="hash-link" aria-label="Direct link to v0.16.0" title="Direct link to v0.16.0">​</a></h2>
+<p>Released on February 6, 2025.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-6">New features<a href="#new-features-6" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Supports DeepSeek R1 and DeepSeek V3.</li>
+<li>GraphRAG refactor: Knowledge graph is dynamically built on an entire dataset rather than on an individual file, and automatically updated when a newly uploaded file starts parsing. See <a href="https://ragflow.io/docs/dev/construct_knowledge_graph" target="_blank" rel="noopener noreferrer">here</a>.</li>
+<li>Adds an <strong>Iteration</strong> agent component and a <strong>Research report generator</strong> agent template. See <a href="/docs/dev/iteration_component">here</a>.</li>
+<li>New UI language: Portuguese.</li>
+<li>Allows setting metadata for a specific file in a dataset to enhance AI-powered chats. See <a href="/docs/dev/set_metada">here</a>.</li>
+<li>Upgrades RAGFlow&#x27;s document engine <a href="https://github.com/infiniflow/infinity" target="_blank" rel="noopener noreferrer">Infinity</a> to v0.6.0.dev3.</li>
+<li>Supports GPU acceleration for DeepDoc (see <a href="https://github.com/infiniflow/ragflow/blob/main/docker/docker-compose-gpu.yml" target="_blank" rel="noopener noreferrer">docker-compose-gpu.yml</a>).</li>
+<li>Supports creating and referencing a <strong>Tag</strong> dataset as a key milestone towards bridging the semantic gap between query and response.</li>
+</ul>
+<div class="theme-admonition theme-admonition-danger admonition_xJq3 alert alert--danger"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 12 16"><path fill-rule="evenodd" d="M5.05.31c.81 2.17.41 3.38-.52 4.31C3.55 5.67 1.98 6.45.9 7.98c-1.45 2.05-1.7 6.53 3.53 7.7-2.2-1.16-2.67-4.52-.3-6.61-.61 2.03.53 3.33 1.94 2.86 1.39-.47 2.3.53 2.27 1.67-.02.78-.31 1.44-1.13 1.81 3.42-.59 4.78-3.42 4.78-5.56 0-2.84-2.53-3.22-1.25-5.61-1.52.13-2.03 1.13-1.89 2.75.09 1.08-1.02 1.8-1.86 1.33-.67-.41-.66-1.19-.06-1.78C8.18 5.31 8.68 2.45 5.05.32L5.03.3l.02.01z"></path></svg></span>IMPORTANT</div><div class="admonitionContent_BuS1"><p>The <strong>Tag dataset</strong> feature is <em>unavailable</em> on the <a href="https://github.com/infiniflow/infinity" target="_blank" rel="noopener noreferrer">Infinity</a> document engine.</p></div></div>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="documentation-4">Documentation<a href="#documentation-4" class="hash-link" aria-label="Direct link to Documentation" title="Direct link to Documentation">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="added-documents-4">Added documents<a href="#added-documents-4" class="hash-link" aria-label="Direct link to Added documents" title="Direct link to Added documents">​</a></h4>
+<ul>
+<li><a href="/docs/dev/construct_knowledge_graph">Construct knowledge graph</a></li>
+<li><a href="/docs/dev/set_metada">Set metadata</a></li>
+<li><a href="/docs/dev/begin_component">Begin component</a></li>
+<li><a href="/docs/dev/guides/agent/agent_component_reference/generate.mdx">Generate component</a></li>
+<li><a href="/docs/dev/guides/agent/agent_component_reference/interact.mdx">Interact component</a></li>
+<li><a href="/docs/dev/retrieval_component">Retrieval component</a></li>
+<li><a href="/docs/dev/categorize_component">Categorize component</a></li>
+<li><a href="/docs/dev/guides/agent/agent_component_reference/keyword.mdx">Keyword component</a></li>
+<li><a href="/docs/dev/message_component">Message component</a></li>
+<li><a href="/docs/dev/guides/agent/agent_component_reference/rewrite.mdx">Rewrite component</a></li>
+<li><a href="/docs/dev/switch_component">Switch component</a></li>
+<li><a href="/docs/dev/guides/agent/agent_component_reference/concentrator.mdx">Concentrator component</a></li>
+<li><a href="/docs/dev/guides/agent/agent_component_reference/template.mdx">Template component</a></li>
+<li><a href="/docs/dev/iteration_component">Iteration component</a></li>
+<li><a href="/docs/dev/guides/agent/agent_component_reference/note.mdx">Note component</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0151">v0.15.1<a href="#v0151" class="hash-link" aria-label="Direct link to v0.15.1" title="Direct link to v0.15.1">​</a></h2>
+<p>Released on December 25, 2024.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="upgrades">Upgrades<a href="#upgrades" class="hash-link" aria-label="Direct link to Upgrades" title="Direct link to Upgrades">​</a></h3>
+<ul>
+<li>Upgrades RAGFlow&#x27;s document engine <a href="https://github.com/infiniflow/infinity" target="_blank" rel="noopener noreferrer">Infinity</a> to v0.5.2.</li>
+<li>Enhances the log display of document parsing status.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="fixed-issues-7">Fixed issues<a href="#fixed-issues-7" class="hash-link" aria-label="Direct link to Fixed issues" title="Direct link to Fixed issues">​</a></h3>
+<p>This release fixes the following issues:</p>
+<ul>
+<li>The <code>SCORE not found</code> and <code>position_int</code> errors returned by <a href="https://github.com/infiniflow/infinity" target="_blank" rel="noopener noreferrer">Infinity</a>.</li>
+<li>Once an embedding model in a specific dataset is changed, embedding models in other datasets can no longer be changed.</li>
+<li>Slow response in question-answering and AI search due to repetitive loading of the embedding model.</li>
+<li>Fails to parse documents with RAPTOR.</li>
+<li>Using the <strong>Table</strong> parsing method results in information loss.</li>
+<li>Miscellaneous API issues.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="api-changes-4">API changes<a href="#api-changes-4" class="hash-link" aria-label="Direct link to API changes" title="Direct link to API changes">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="http-apis-3">HTTP APIs<a href="#http-apis-3" class="hash-link" aria-label="Direct link to HTTP APIs" title="Direct link to HTTP APIs">​</a></h4>
+<p>Adds an optional parameter <code>&quot;user_id&quot;</code> to the following APIs:</p>
+<ul>
+<li><a href="https://ragflow.io/docs/dev/http_api_reference#create-session-with-chat-assistant" target="_blank" rel="noopener noreferrer">Create session with chat assistant</a></li>
+<li><a href="https://ragflow.io/docs/dev/http_api_reference#update-chat-assistants-session" target="_blank" rel="noopener noreferrer">Update chat assistant&#x27;s session</a></li>
+<li><a href="https://ragflow.io/docs/dev/http_api_reference#list-chat-assistants-sessions" target="_blank" rel="noopener noreferrer">List chat assistant&#x27;s sessions</a></li>
+<li><a href="https://ragflow.io/docs/dev/http_api_reference#create-session-with-agent" target="_blank" rel="noopener noreferrer">Create session with agent</a></li>
+<li><a href="https://ragflow.io/docs/dev/http_api_reference#converse-with-chat-assistant" target="_blank" rel="noopener noreferrer">Converse with chat assistant</a></li>
+<li><a href="https://ragflow.io/docs/dev/http_api_reference#converse-with-agent" target="_blank" rel="noopener noreferrer">Converse with agent</a></li>
+<li><a href="https://ragflow.io/docs/dev/http_api_reference#list-agent-sessions" target="_blank" rel="noopener noreferrer">List agent sessions</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0150">v0.15.0<a href="#v0150" class="hash-link" aria-label="Direct link to v0.15.0" title="Direct link to v0.15.0">​</a></h2>
+<p>Released on December 18, 2024.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-7">New features<a href="#new-features-7" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Introduces additional Agent-specific APIs.</li>
+<li>Supports using page rank score to improve retrieval performance when searching across multiple datasets.</li>
+<li>Offers an iframe in Chat and Agent to facilitate the integration of RAGFlow into your webpage.</li>
+<li>Adds a Helm chart for deploying RAGFlow on Kubernetes.</li>
+<li>Supports importing or exporting an agent in JSON format.</li>
+<li>Supports step run for Agent components/tools.</li>
+<li>Adds a new UI language: Japanese.</li>
+<li>Supports resuming GraphRAG and RAPTOR from a failure, enhancing task management resilience.</li>
+<li>Adds more Mistral models.</li>
+<li>Adds a dark mode to the UI, allowing users to toggle between light and dark themes.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="improvements-7">Improvements<a href="#improvements-7" class="hash-link" aria-label="Direct link to Improvements" title="Direct link to Improvements">​</a></h3>
+<ul>
+<li>Upgrades the Document Layout Analysis model in DeepDoc.</li>
+<li>Significantly enhances the retrieval performance when using <a href="https://github.com/infiniflow/infinity" target="_blank" rel="noopener noreferrer">Infinity</a> as document engine.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="api-changes-5">API changes<a href="#api-changes-5" class="hash-link" aria-label="Direct link to API changes" title="Direct link to API changes">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="http-apis-4">HTTP APIs<a href="#http-apis-4" class="hash-link" aria-label="Direct link to HTTP APIs" title="Direct link to HTTP APIs">​</a></h4>
+<ul>
+<li><a href="https://ragflow.io/docs/dev/http_api_reference#list-agent-sessions" target="_blank" rel="noopener noreferrer">List agent sessions</a></li>
+<li><a href="https://ragflow.io/docs/dev/http_api_reference#list-agents" target="_blank" rel="noopener noreferrer">List agents</a></li>
+</ul>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="python-apis-3">Python APIs<a href="#python-apis-3" class="hash-link" aria-label="Direct link to Python APIs" title="Direct link to Python APIs">​</a></h4>
+<ul>
+<li><a href="https://ragflow.io/docs/dev/python_api_reference#list-agent-sessions" target="_blank" rel="noopener noreferrer">List agent sessions</a></li>
+<li><a href="https://ragflow.io/docs/dev/python_api_reference#list-agents" target="_blank" rel="noopener noreferrer">List agents</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0141">v0.14.1<a href="#v0141" class="hash-link" aria-label="Direct link to v0.14.1" title="Direct link to v0.14.1">​</a></h2>
+<p>Released on November 29, 2024.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="improvements-8">Improvements<a href="#improvements-8" class="hash-link" aria-label="Direct link to Improvements" title="Direct link to Improvements">​</a></h3>
+<p>Adds <a href="https://github.com/infiniflow/ragflow/blob/main/docker/infinity_conf.toml" target="_blank" rel="noopener noreferrer">Infinity&#x27;s configuration file</a> to facilitate integration and customization of <a href="https://github.com/infiniflow/infinity" target="_blank" rel="noopener noreferrer">Infinity</a> as a document engine. From this release onwards, updates to Infinity&#x27;s configuration can be made directly within RAGFlow and will take effect immediately after restarting RAGFlow using <code>docker compose</code>. <a href="https://github.com/infiniflow/ragflow/pull/3715" target="_blank" rel="noopener noreferrer">#3715</a></p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="fixed-issues-8">Fixed issues<a href="#fixed-issues-8" class="hash-link" aria-label="Direct link to Fixed issues" title="Direct link to Fixed issues">​</a></h3>
+<p>This release fixes the following issues:</p>
+<ul>
+<li>Unable to display or edit content of a chunk after clicking it.</li>
+<li>A <code>&#x27;Not found&#x27;</code> error in Elasticsearch.</li>
+<li>Chinese text becoming garbled during parsing.</li>
+<li>A compatibility issue with Polars.</li>
+<li>A compatibility issue between Infinity and GraphRAG.</li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0140">v0.14.0<a href="#v0140" class="hash-link" aria-label="Direct link to v0.14.0" title="Direct link to v0.14.0">​</a></h2>
+<p>Released on November 26, 2024.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-8">New features<a href="#new-features-8" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Supports <a href="https://github.com/infiniflow/infinity" target="_blank" rel="noopener noreferrer">Infinity</a> or Elasticsearch (default) as document engine for vector storage and full-text indexing. <a href="https://github.com/infiniflow/ragflow/pull/2894" target="_blank" rel="noopener noreferrer">#2894</a></li>
+<li>Enhances user experience by adding more variables to the Agent and implementing auto-saving.</li>
+<li>Adds a three-step translation agent template, inspired by <a href="https://github.com/andrewyng/translation-agent" target="_blank" rel="noopener noreferrer">Andrew Ng&#x27;s translation agent</a>.</li>
+<li>Adds an SEO-optimized blog writing agent template.</li>
+<li>Provides HTTP and Python APIs for conversing with an agent.</li>
+<li>Supports the use of English synonyms during retrieval processes.</li>
+<li>Optimizes term weight calculations, reducing the retrieval time by 50%.</li>
+<li>Improves task executor monitoring with additional performance indicators.</li>
+<li>Replaces Redis with Valkey.</li>
+<li>Adds three new UI languages (<em>contributed by the community</em>): Indonesian, Spanish, and Vietnamese.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="compatibility-changes-3">Compatibility changes<a href="#compatibility-changes-3" class="hash-link" aria-label="Direct link to Compatibility changes" title="Direct link to Compatibility changes">​</a></h3>
+<p>From this release onwards, <strong>service_config.yaml.template</strong> replaces <strong>service_config.yaml</strong> for configuring backend services. Upon Docker container startup, the environment variables defined in this template file are automatically populated and a <strong>service_config.yaml</strong> is auto-generated from it. <a href="https://github.com/infiniflow/ragflow/pull/3341" target="_blank" rel="noopener noreferrer">#3341</a></p>
+<p>This approach eliminates the need to manually update <strong>service_config.yaml</strong> after making changes to <strong>.env</strong>, facilitating dynamic environment configurations.</p>
+<div class="theme-admonition theme-admonition-danger admonition_xJq3 alert alert--danger"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 12 16"><path fill-rule="evenodd" d="M5.05.31c.81 2.17.41 3.38-.52 4.31C3.55 5.67 1.98 6.45.9 7.98c-1.45 2.05-1.7 6.53 3.53 7.7-2.2-1.16-2.67-4.52-.3-6.61-.61 2.03.53 3.33 1.94 2.86 1.39-.47 2.3.53 2.27 1.67-.02.78-.31 1.44-1.13 1.81 3.42-.59 4.78-3.42 4.78-5.56 0-2.84-2.53-3.22-1.25-5.61-1.52.13-2.03 1.13-1.89 2.75.09 1.08-1.02 1.8-1.86 1.33-.67-.41-.66-1.19-.06-1.78C8.18 5.31 8.68 2.45 5.05.32L5.03.3l.02.01z"></path></svg></span>IMPORTANT</div><div class="admonitionContent_BuS1"><p>Ensure that you <a href="https://ragflow.io/docs/dev/upgrade_ragflow#upgrade-ragflow-to-the-most-recent-officially-published-release" target="_blank" rel="noopener noreferrer">upgrade <strong>both</strong> your code <strong>and</strong> Docker image to this release</a> before trying this new approach.</p></div></div>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="api-changes-6">API changes<a href="#api-changes-6" class="hash-link" aria-label="Direct link to API changes" title="Direct link to API changes">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="http-apis-5">HTTP APIs<a href="#http-apis-5" class="hash-link" aria-label="Direct link to HTTP APIs" title="Direct link to HTTP APIs">​</a></h4>
+<ul>
+<li><a href="https://ragflow.io/docs/dev/http_api_reference#create-session-with-agent" target="_blank" rel="noopener noreferrer">Create session with agent</a></li>
+<li><a href="https://ragflow.io/docs/dev/http_api_reference#converse-with-agent" target="_blank" rel="noopener noreferrer">Converse with agent</a></li>
+</ul>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="python-apis-4">Python APIs<a href="#python-apis-4" class="hash-link" aria-label="Direct link to Python APIs" title="Direct link to Python APIs">​</a></h4>
+<ul>
+<li><a href="https://ragflow.io/docs/dev/python_api_reference#create-session-with-agent" target="_blank" rel="noopener noreferrer">Create session with agent</a></li>
+<li><a href="https://ragflow.io/docs/dev/python_api_reference#create-session-with-agent" target="_blank" rel="noopener noreferrer">Converse with agent</a></li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="documentation-5">Documentation<a href="#documentation-5" class="hash-link" aria-label="Direct link to Documentation" title="Direct link to Documentation">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="added-documents-5">Added documents<a href="#added-documents-5" class="hash-link" aria-label="Direct link to Added documents" title="Direct link to Added documents">​</a></h4>
+<ul>
+<li><a href="https://ragflow.io/docs/dev/configurations" target="_blank" rel="noopener noreferrer">Configurations</a></li>
+<li><a href="/docs/dev/manage_team_members">Manage team members</a></li>
+<li><a href="https://ragflow.io/docs/dev/run_health_check" target="_blank" rel="noopener noreferrer">Run health check on RAGFlow&#x27;s dependencies</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0130">v0.13.0<a href="#v0130" class="hash-link" aria-label="Direct link to v0.13.0" title="Direct link to v0.13.0">​</a></h2>
+<p>Released on October 31, 2024.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-9">New features<a href="#new-features-9" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Adds the team management functionality for all users.</li>
+<li>Updates the Agent UI to improve usability.</li>
+<li>Adds support for Markdown chunking in the <strong>General</strong> chunking method.</li>
+<li>Introduces an <strong>invoke</strong> tool within the Agent UI.</li>
+<li>Integrates support for Dify&#x27;s knowledge base API.</li>
+<li>Adds support for GLM4-9B and Yi-Lightning models.</li>
+<li>Introduces HTTP and Python APIs for dataset management, file management within dataset, and chat assistant management.</li>
+</ul>
+<div class="theme-admonition theme-admonition-tip admonition_xJq3 alert alert--success"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 12 16"><path fill-rule="evenodd" d="M6.5 0C3.48 0 1 2.19 1 5c0 .92.55 2.25 1 3 1.34 2.25 1.78 2.78 2 4v1h5v-1c.22-1.22.66-1.75 2-4 .45-.75 1-2.08 1-3 0-2.81-2.48-5-5.5-5zm3.64 7.48c-.25.44-.47.8-.67 1.11-.86 1.41-1.25 2.06-1.45 3.23-.02.05-.02.11-.02.17H5c0-.06 0-.13-.02-.17-.2-1.17-.59-1.83-1.45-3.23-.2-.31-.42-.67-.67-1.11C2.44 6.78 2 5.65 2 5c0-2.2 2.02-4 4.5-4 1.22 0 2.36.42 3.22 1.19C10.55 2.94 11 3.94 11 5c0 .66-.44 1.78-.86 2.48zM4 14h5c-.23 1.14-1.3 2-2.5 2s-2.27-.86-2.5-2z"></path></svg></span>NOTE</div><div class="admonitionContent_BuS1"><p>To download RAGFlow&#x27;s Python SDK:</p><div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_biex"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">pip install ragflow-sdk==0.13.0</span><br></span></code></pre><div class="buttonGroup__atx"><button type="button" aria-label="Copy code to clipboard" title="Copy" class="clean-btn"><span class="copyButtonIcons_eSgA" aria-hidden="true"><svg viewBox="0 0 24 24" class="copyButtonIcon_y97N"><path fill="currentColor" d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z"></path></svg><svg viewBox="0 0 24 24" class="copyButtonSuccessIcon_LjdS"><path fill="currentColor" d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"></path></svg></span></button></div></div></div></div></div>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="documentation-6">Documentation<a href="#documentation-6" class="hash-link" aria-label="Direct link to Documentation" title="Direct link to Documentation">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="added-documents-6">Added documents<a href="#added-documents-6" class="hash-link" aria-label="Direct link to Added documents" title="Direct link to Added documents">​</a></h4>
+<ul>
+<li><a href="/docs/dev/acquire_ragflow_api_key">Acquire a RAGFlow API key</a></li>
+<li><a href="/docs/dev/http_api_reference">HTTP API Reference</a></li>
+<li><a href="/docs/dev/python_api_reference">Python API Reference</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0120">v0.12.0<a href="#v0120" class="hash-link" aria-label="Direct link to v0.12.0" title="Direct link to v0.12.0">​</a></h2>
+<p>Released on September 30, 2024.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-10">New features<a href="#new-features-10" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Offers slim editions of RAGFlow&#x27;s Docker images, which do not include built-in BGE/BCE embedding or reranking models.</li>
+<li>Improves the results of multi-round dialogues.</li>
+<li>Enables users to remove added LLM vendors.</li>
+<li>Adds support for <strong>OpenTTS</strong> and <strong>SparkTTS</strong> models.</li>
+<li>Implements an <strong>Excel to HTML</strong> toggle in the <strong>General</strong> chunking method, allowing users to parse a spreadsheet into either HTML tables or key-value pairs by row.</li>
+<li>Adds agent tools <strong>YahooFinance</strong> and <strong>Jin10</strong>.</li>
+<li>Adds an investment advisor agent template.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="compatibility-changes-4">Compatibility changes<a href="#compatibility-changes-4" class="hash-link" aria-label="Direct link to Compatibility changes" title="Direct link to Compatibility changes">​</a></h3>
+<p>From this release onwards, RAGFlow offers slim editions of its Docker images to improve the experience for users with limited Internet access. A slim edition of RAGFlow&#x27;s Docker image does not include built-in BGE/BCE embedding models and has a size of about 1GB; a full edition of RAGFlow is approximately 9GB and includes two built-in embedding models.</p>
+<p>The default Docker image edition is <code>nightly-slim</code>. The following list clarifies the differences between various editions:</p>
+<ul>
+<li><code>nightly-slim</code>: The slim edition of the most recent tested Docker image.</li>
+<li><code>v0.12.0-slim</code>: The slim edition of the most recent <strong>officially released</strong> Docker image.</li>
+<li><code>nightly</code>: The full edition of the most recent tested Docker image.</li>
+<li><code>v0.12.0</code>: The full edition of the most recent <strong>officially released</strong> Docker image.</li>
+</ul>
+<p>See <a href="https://ragflow.io/docs/dev/upgrade_ragflow" target="_blank" rel="noopener noreferrer">Upgrade RAGFlow</a> for instructions on upgrading.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="documentation-7">Documentation<a href="#documentation-7" class="hash-link" aria-label="Direct link to Documentation" title="Direct link to Documentation">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="added-documents-7">Added documents<a href="#added-documents-7" class="hash-link" aria-label="Direct link to Added documents" title="Direct link to Added documents">​</a></h4>
+<ul>
+<li><a href="https://ragflow.io/docs/dev/upgrade_ragflow" target="_blank" rel="noopener noreferrer">Upgrade RAGFlow</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0110">v0.11.0<a href="#v0110" class="hash-link" aria-label="Direct link to v0.11.0" title="Direct link to v0.11.0">​</a></h2>
+<p>Released on September 14, 2024.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-11">New features<a href="#new-features-11" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Introduces an AI search interface within the RAGFlow UI.</li>
+<li>Supports audio output via <strong>FishAudio</strong> or <strong>Tongyi Qwen TTS</strong>.</li>
+<li>Allows the use of Postgres for metadata storage, in addition to MySQL.</li>
+<li>Supports object storage options with S3 or Azure Blob.</li>
+<li>Supports model vendors: <strong>Anthropic</strong>, <strong>Voyage AI</strong>, and <strong>Google Cloud</strong>.</li>
+<li>Supports the use of <strong>Tencent Cloud ASR</strong> for audio content recognition.</li>
+<li>Adds finance-specific agent components: <strong>WenCai</strong>, <strong>AkShare</strong>, <strong>YahooFinance</strong>, and <strong>TuShare</strong>.</li>
+<li>Adds a medical consultant agent template.</li>
+<li>Supports running retrieval benchmarking on the following datasets:<!-- -->
+<ul>
+<li><a href="https://huggingface.co/datasets/microsoft/ms_marco" target="_blank" rel="noopener noreferrer">ms_marco_v1.1</a></li>
+<li><a href="https://huggingface.co/datasets/mandarjoshi/trivia_qa" target="_blank" rel="noopener noreferrer">trivia_qa</a></li>
+<li><a href="https://huggingface.co/datasets/miracl/miracl" target="_blank" rel="noopener noreferrer">miracl</a></li>
+</ul>
+</li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v0100">v0.10.0<a href="#v0100" class="hash-link" aria-label="Direct link to v0.10.0" title="Direct link to v0.10.0">​</a></h2>
+<p>Released on August 26, 2024.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-12">New features<a href="#new-features-12" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Introduces a text-to-SQL template in the Agent UI.</li>
+<li>Implements Agent APIs.</li>
+<li>Incorporates monitoring for the task executor.</li>
+<li>Introduces Agent tools <strong>GitHub</strong>, <strong>DeepL</strong>, <strong>BaiduFanyi</strong>, <strong>QWeather</strong>, and <strong>GoogleScholar</strong>.</li>
+<li>Supports chunking of EML files.</li>
+<li>Supports more LLMs or model services: <strong>GPT-4o-mini</strong>, <strong>PerfXCloud</strong>, <strong>TogetherAI</strong>, <strong>Upstage</strong>, <strong>Novita AI</strong>, <strong>01.AI</strong>, <strong>SiliconFlow</strong>, <strong>PPIO</strong>, <strong>XunFei Spark</strong>, <strong>Baidu Yiyan</strong>, and <strong>Tencent Hunyuan</strong>.</li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v090">v0.9.0<a href="#v090" class="hash-link" aria-label="Direct link to v0.9.0" title="Direct link to v0.9.0">​</a></h2>
+<p>Released on August 6, 2024.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-13">New features<a href="#new-features-13" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Supports GraphRAG as a chunking method.</li>
+<li>Introduces Agent component <strong>Keyword</strong> and search tools, including <strong>Baidu</strong>, <strong>DuckDuckGo</strong>, <strong>PubMed</strong>, <strong>Wikipedia</strong>, <strong>Bing</strong>, and <strong>Google</strong>.</li>
+<li>Supports speech-to-text recognition for audio files.</li>
+<li>Supports model vendors <strong>Gemini</strong> and <strong>Groq</strong>.</li>
+<li>Supports inference frameworks, engines, and services including <strong>LM studio</strong>, <strong>OpenRouter</strong>, <strong>LocalAI</strong>, and <strong>Nvidia API</strong>.</li>
+<li>Supports using reranker models in Xinference.</li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v080">v0.8.0<a href="#v080" class="hash-link" aria-label="Direct link to v0.8.0" title="Direct link to v0.8.0">​</a></h2>
+<p>Released on July 8, 2024.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-14">New features<a href="#new-features-14" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Supports Agentic RAG, enabling graph-based workflow construction for RAG and agents.</li>
+<li>Supports model vendors <strong>Mistral</strong>, <strong>MiniMax</strong>, <strong>Bedrock</strong>, and <strong>Azure OpenAI</strong>.</li>
+<li>Supports DOCX files in the MANUAL chunking method.</li>
+<li>Supports DOCX, MD, and PDF files in the Q&amp;A chunking method.</li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v070">v0.7.0<a href="#v070" class="hash-link" aria-label="Direct link to v0.7.0" title="Direct link to v0.7.0">​</a></h2>
+<p>Released on May 31, 2024.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-15">New features<a href="#new-features-15" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Supports the use of reranker models.</li>
+<li>Integrates reranker and embedding models: <a href="https://github.com/netease-youdao/BCEmbedding" target="_blank" rel="noopener noreferrer">BCE</a>, <a href="https://github.com/FlagOpen/FlagEmbedding" target="_blank" rel="noopener noreferrer">BGE</a>, and <a href="https://jina.ai/embeddings/" target="_blank" rel="noopener noreferrer">Jina</a>.</li>
+<li>Supports LLMs Baichuan and VolcanoArk.</li>
+<li>Implements <a href="https://arxiv.org/html/2401.18059v1" target="_blank" rel="noopener noreferrer">RAPTOR</a> for improved text retrieval.</li>
+<li>Supports HTML files in the GENERAL chunking method.</li>
+<li>Provides HTTP and Python APIs for deleting documents by ID.</li>
+<li>Supports ARM64 platforms.</li>
+</ul>
+<div class="theme-admonition theme-admonition-danger admonition_xJq3 alert alert--danger"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 12 16"><path fill-rule="evenodd" d="M5.05.31c.81 2.17.41 3.38-.52 4.31C3.55 5.67 1.98 6.45.9 7.98c-1.45 2.05-1.7 6.53 3.53 7.7-2.2-1.16-2.67-4.52-.3-6.61-.61 2.03.53 3.33 1.94 2.86 1.39-.47 2.3.53 2.27 1.67-.02.78-.31 1.44-1.13 1.81 3.42-.59 4.78-3.42 4.78-5.56 0-2.84-2.53-3.22-1.25-5.61-1.52.13-2.03 1.13-1.89 2.75.09 1.08-1.02 1.8-1.86 1.33-.67-.41-.66-1.19-.06-1.78C8.18 5.31 8.68 2.45 5.05.32L5.03.3l.02.01z"></path></svg></span>IMPORTANT</div><div class="admonitionContent_BuS1"><p>While we also test RAGFlow on ARM64 platforms, we do not maintain RAGFlow Docker images for ARM.</p><p>If you are on an ARM platform, follow <a href="/docs/dev/build_docker_image">this guide</a> to build a RAGFlow Docker image.</p></div></div>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="api-changes-7">API changes<a href="#api-changes-7" class="hash-link" aria-label="Direct link to API changes" title="Direct link to API changes">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="http-api">HTTP API<a href="#http-api" class="hash-link" aria-label="Direct link to HTTP API" title="Direct link to HTTP API">​</a></h4>
+<ul>
+<li><a href="https://ragflow.io/docs/dev/http_api_reference#delete-documents" target="_blank" rel="noopener noreferrer">Delete documents</a></li>
+</ul>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="python-api">Python API<a href="#python-api" class="hash-link" aria-label="Direct link to Python API" title="Direct link to Python API">​</a></h4>
+<ul>
+<li><a href="https://ragflow.io/docs/dev/python_api_reference#delete-documents" target="_blank" rel="noopener noreferrer">Delete documents</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v060">v0.6.0<a href="#v060" class="hash-link" aria-label="Direct link to v0.6.0" title="Direct link to v0.6.0">​</a></h2>
+<p>Released on May 21, 2024.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-16">New features<a href="#new-features-16" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Supports streaming output.</li>
+<li>Provides HTTP and Python APIs for retrieving document chunks.</li>
+<li>Supports monitoring of system components, including Elasticsearch, MySQL, Redis, and MinIO.</li>
+<li>Supports disabling <strong>Layout Recognition</strong> in the GENERAL chunking method to reduce file chunking time.</li>
+</ul>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="api-changes-8">API changes<a href="#api-changes-8" class="hash-link" aria-label="Direct link to API changes" title="Direct link to API changes">​</a></h3>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="http-api-1">HTTP API<a href="#http-api-1" class="hash-link" aria-label="Direct link to HTTP API" title="Direct link to HTTP API">​</a></h4>
+<ul>
+<li><a href="https://ragflow.io/docs/dev/http_api_reference#retrieve-chunks" target="_blank" rel="noopener noreferrer">Retrieve chunks</a></li>
+</ul>
+<h4 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="python-api-1">Python API<a href="#python-api-1" class="hash-link" aria-label="Direct link to Python API" title="Direct link to Python API">​</a></h4>
+<ul>
+<li><a href="https://ragflow.io/docs/dev/python_api_reference#retrieve-chunks" target="_blank" rel="noopener noreferrer">Retrieve chunks</a></li>
+</ul>
+<h2 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="v050">v0.5.0<a href="#v050" class="hash-link" aria-label="Direct link to v0.5.0" title="Direct link to v0.5.0">​</a></h2>
+<p>Released on May 8, 2024.</p>
+<h3 class="anchor anchorWithHideOnScrollNavbar_WYt5" id="new-features-17">New features<a href="#new-features-17" class="hash-link" aria-label="Direct link to New features" title="Direct link to New features">​</a></h3>
+<ul>
+<li>Supports LLM DeepSeek.</li>
+</ul></div><footer class="theme-doc-footer docusaurus-mt-lg"><div class="theme-doc-footer-edit-meta-row row"><div class="col"><a href="https://github.com/infiniflow/ragflow/tree/main/docs/release_notes.md" target="_blank" rel="noopener noreferrer" class="theme-edit-this-page"><svg fill="currentColor" height="20" width="20" viewBox="0 0 40 40" class="iconEdit_Z9Sw" aria-hidden="true"><g><path d="m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z"></path></g></svg>Edit this page</a></div><div class="col lastUpdated_vwxv"></div></div></footer></article><nav class="pagination-nav docusaurus-mt-lg" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/docs/dev/configurations"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Configuration</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/docs/dev/category/guides"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">Guides</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#v0210" class="table-of-contents__link toc-highlight">v0.21.0</a><ul><li><a href="#new-features" class="table-of-contents__link toc-highlight">New features</a></li><li><a href="#improvements" class="table-of-contents__link toc-highlight">Improvements</a></li><li><a href="#added-models" class="table-of-contents__link toc-highlight">Added models</a></li><li><a href="#new-agent-templates" class="table-of-contents__link toc-highlight">New agent templates</a></li></ul></li><li><a href="#v0205" class="table-of-contents__link toc-highlight">v0.20.5</a><ul><li><a href="#improvements-1" class="table-of-contents__link toc-highlight">Improvements</a></li><li><a href="#added-models-1" class="table-of-contents__link toc-highlight">Added models</a></li><li><a href="#fixed-issues" class="table-of-contents__link toc-highlight">Fixed issues</a></li><li><a href="#api-changes" class="table-of-contents__link toc-highlight">API changes</a></li></ul></li><li><a href="#v0204" class="table-of-contents__link toc-highlight">v0.20.4</a><ul><li><a href="#improvements-2" class="table-of-contents__link toc-highlight">Improvements</a></li><li><a href="#added-models-2" class="table-of-contents__link toc-highlight">Added models</a></li><li><a href="#new-agent-templates-1" class="table-of-contents__link toc-highlight">New Agent templates</a></li><li><a href="#fixed-issues-1" class="table-of-contents__link toc-highlight">Fixed issues</a></li></ul></li><li><a href="#v0203" class="table-of-contents__link toc-highlight">v0.20.3</a><ul><li><a href="#improvements-3" class="table-of-contents__link toc-highlight">Improvements</a></li><li><a href="#new-agent-templates-2" class="table-of-contents__link toc-highlight">New Agent templates</a></li><li><a href="#fixed-issues-2" class="table-of-contents__link toc-highlight">Fixed issues</a></li><li><a href="#api-changes-1" class="table-of-contents__link toc-highlight">API changes</a></li></ul></li><li><a href="#v0201" class="table-of-contents__link toc-highlight">v0.20.1</a><ul><li><a href="#new-features-1" class="table-of-contents__link toc-highlight">New Features</a></li><li><a href="#added-models-3" class="table-of-contents__link toc-highlight">Added Models</a></li><li><a href="#new-agent-templates-both-workflow-and-agentic" class="table-of-contents__link toc-highlight">New agent templates (both workflow and agentic)</a></li><li><a href="#fixed-issues-3" class="table-of-contents__link toc-highlight">Fixed Issues</a></li></ul></li><li><a href="#v0200" class="table-of-contents__link toc-highlight">v0.20.0</a><ul><li><a href="#compatibility-changes" class="table-of-contents__link toc-highlight">Compatibility changes</a></li><li><a href="#new-features-2" class="table-of-contents__link toc-highlight">New features</a></li><li><a href="#new-agent-templates-introduced" class="table-of-contents__link toc-highlight">New agent templates introduced</a></li></ul></li><li><a href="#v0191" class="table-of-contents__link toc-highlight">v0.19.1</a><ul><li><a href="#fixed-issues-4" class="table-of-contents__link toc-highlight">Fixed issues</a></li><li><a href="#added-models-4" class="table-of-contents__link toc-highlight">Added models</a></li></ul></li><li><a href="#v0190" class="table-of-contents__link toc-highlight">v0.19.0</a><ul><li><a href="#new-features-3" class="table-of-contents__link toc-highlight">New features</a></li><li><a href="#documentation" class="table-of-contents__link toc-highlight">Documentation</a></li></ul></li><li><a href="#v0180" class="table-of-contents__link toc-highlight">v0.18.0</a><ul><li><a href="#compatibility-changes-1" class="table-of-contents__link toc-highlight">Compatibility changes</a></li><li><a href="#new-features-4" class="table-of-contents__link toc-highlight">New features</a></li><li><a href="#improvements-4" class="table-of-contents__link toc-highlight">Improvements</a></li><li><a href="#documentation-1" class="table-of-contents__link toc-highlight">Documentation</a></li></ul></li><li><a href="#v0172" class="table-of-contents__link toc-highlight">v0.17.2</a><ul><li><a href="#compatibility-changes-2" class="table-of-contents__link toc-highlight">Compatibility changes</a></li><li><a href="#improvements-5" class="table-of-contents__link toc-highlight">Improvements</a></li><li><a href="#fixed-issues-5" class="table-of-contents__link toc-highlight">Fixed issues</a></li><li><a href="#api-changes-2" class="table-of-contents__link toc-highlight">API changes</a></li></ul></li><li><a href="#v0171" class="table-of-contents__link toc-highlight">v0.17.1</a><ul><li><a href="#improvements-6" class="table-of-contents__link toc-highlight">Improvements</a></li><li><a href="#fixed-issues-6" class="table-of-contents__link toc-highlight">Fixed issues</a></li><li><a href="#documentation-2" class="table-of-contents__link toc-highlight">Documentation</a></li></ul></li><li><a href="#v0170" class="table-of-contents__link toc-highlight">v0.17.0</a><ul><li><a href="#new-features-5" class="table-of-contents__link toc-highlight">New features</a></li><li><a href="#api-changes-3" class="table-of-contents__link toc-highlight">API changes</a></li><li><a href="#documentation-3" class="table-of-contents__link toc-highlight">Documentation</a></li></ul></li><li><a href="#v0160" class="table-of-contents__link toc-highlight">v0.16.0</a><ul><li><a href="#new-features-6" class="table-of-contents__link toc-highlight">New features</a></li><li><a href="#documentation-4" class="table-of-contents__link toc-highlight">Documentation</a></li></ul></li><li><a href="#v0151" class="table-of-contents__link toc-highlight">v0.15.1</a><ul><li><a href="#upgrades" class="table-of-contents__link toc-highlight">Upgrades</a></li><li><a href="#fixed-issues-7" class="table-of-contents__link toc-highlight">Fixed issues</a></li><li><a href="#api-changes-4" class="table-of-contents__link toc-highlight">API changes</a></li></ul></li><li><a href="#v0150" class="table-of-contents__link toc-highlight">v0.15.0</a><ul><li><a href="#new-features-7" class="table-of-contents__link toc-highlight">New features</a></li><li><a href="#improvements-7" class="table-of-contents__link toc-highlight">Improvements</a></li><li><a href="#api-changes-5" class="table-of-contents__link toc-highlight">API changes</a></li></ul></li><li><a href="#v0141" class="table-of-contents__link toc-highlight">v0.14.1</a><ul><li><a href="#improvements-8" class="table-of-contents__link toc-highlight">Improvements</a></li><li><a href="#fixed-issues-8" class="table-of-contents__link toc-highlight">Fixed issues</a></li></ul></li><li><a href="#v0140" class="table-of-contents__link toc-highlight">v0.14.0</a><ul><li><a href="#new-features-8" class="table-of-contents__link toc-highlight">New features</a></li><li><a href="#compatibility-changes-3" class="table-of-contents__link toc-highlight">Compatibility changes</a></li><li><a href="#api-changes-6" class="table-of-contents__link toc-highlight">API changes</a></li><li><a href="#documentation-5" class="table-of-contents__link toc-highlight">Documentation</a></li></ul></li><li><a href="#v0130" class="table-of-contents__link toc-highlight">v0.13.0</a><ul><li><a href="#new-features-9" class="table-of-contents__link toc-highlight">New features</a></li><li><a href="#documentation-6" class="table-of-contents__link toc-highlight">Documentation</a></li></ul></li><li><a href="#v0120" class="table-of-contents__link toc-highlight">v0.12.0</a><ul><li><a href="#new-features-10" class="table-of-contents__link toc-highlight">New features</a></li><li><a href="#compatibility-changes-4" class="table-of-contents__link toc-highlight">Compatibility changes</a></li><li><a href="#documentation-7" class="table-of-contents__link toc-highlight">Documentation</a></li></ul></li><li><a href="#v0110" class="table-of-contents__link toc-highlight">v0.11.0</a><ul><li><a href="#new-features-11" class="table-of-contents__link toc-highlight">New features</a></li></ul></li><li><a href="#v0100" class="table-of-contents__link toc-highlight">v0.10.0</a><ul><li><a href="#new-features-12" class="table-of-contents__link toc-highlight">New features</a></li></ul></li><li><a href="#v090" class="table-of-contents__link toc-highlight">v0.9.0</a><ul><li><a href="#new-features-13" class="table-of-contents__link toc-highlight">New features</a></li></ul></li><li><a href="#v080" class="table-of-contents__link toc-highlight">v0.8.0</a><ul><li><a href="#new-features-14" class="table-of-contents__link toc-highlight">New features</a></li></ul></li><li><a href="#v070" class="table-of-contents__link toc-highlight">v0.7.0</a><ul><li><a href="#new-features-15" class="table-of-contents__link toc-highlight">New features</a></li><li><a href="#api-changes-7" class="table-of-contents__link toc-highlight">API changes</a></li></ul></li><li><a href="#v060" class="table-of-contents__link toc-highlight">v0.6.0</a><ul><li><a href="#new-features-16" class="table-of-contents__link toc-highlight">New features</a></li><li><a href="#api-changes-8" class="table-of-contents__link toc-highlight">API changes</a></li></ul></li><li><a href="#v050" class="table-of-contents__link toc-highlight">v0.5.0</a><ul><li><a href="#new-features-17" class="table-of-contents__link toc-highlight">New features</a></li></ul></li></ul></div></div></div></div></main></div></div></div><footer class="footer"><div class="container container-fluid"><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2025 InfiniFlow.</div></div></div></footer></div>
+</body>
+</html>
